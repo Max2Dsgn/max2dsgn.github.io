@@ -93,8 +93,8 @@ def build_prompt(headlines):
 def call_openai(prompt):
     openai.api_key = st.secrets["OPENAI_API_KEY"]
     try:
-        response = openai.chat.completions.create(
-            model="gpt-6-luna",
+        response = openai.completions.create(
+            model="gpt-4o-mini",
             prompt=prompt,
             max_tokens=800,
             temperature=0.7,
