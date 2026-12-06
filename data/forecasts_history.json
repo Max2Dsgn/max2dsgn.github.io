@@ -1,5 +1,318 @@
 [
   {
+    "date": "2026-12-06",
+    "forecast": "**Главный вектор:** В продуктах с ИИ важнее становится не автономность сама по себе, а понятный контроль над действиями системы и возможность обратиться к человеку [20, 26].\n\n**Что изменилось:** Вектор прежний; новости дают ограниченные сигналы о контроле и монетизации ИИ-контента, но не подтверждают прежнюю гипотезу о координации систем [1, 20, 24–26].\n\n- **Неделя —** Новых системных сигналов нет: базовый сценарий — команды продолжат устранять заметные сбои ИИ, а не менять интерфейсные принципы; пересмотр — при подтверждённых массовых инцидентах. Механизм — цена ошибки в пользовательском сценарии. **Уверенность: средняя.**\n- **Месяц —** Платформы, вероятно, будут яснее разделять доступность ИИ-контента и его монетизацию: YouTube ограничивает выплаты за полностью ИИ-сгенерированные треки, но не удаляет их [1]. **Уверенность: средняя.**\n- **Год —** В клиентских сервисах станет заметнее явный переход от бота к человеку: калифорнийская норма предусматривает такую возможность с 2027 года [26]. Механизм — регуляторные требования и недоверие к автоматизации. **Уверенность: средняя.**\n- **3 года —** Вероятно, роли в продуктовых командах будут меняться быстрее, чем исчезать целые профессии: ИИ автоматизирует отдельные задачи и сближает работу над анализом, разработкой и управлением [T:21, T:20]. **Уверенность: низкая.**\n- **5 лет —** Роботы и дроны могут чаще включаться в специализированные сценарии реагирования, но массовое внедрение не следует из единичного соревнования и интервью [T:30, T:10]. Условие пересмотра — данные о надёжности и окупаемости. **Уверенность: низкая.**\n\n**Россия:** Данных для прогноза по рынку внедрения и занятости недостаточно; оценка о трансформации IT-ролей — мнение специалиста, не замер рынка [21].\n\n**Растёт в ценности:** проектирование контроля и эскалации к человеку. **Снижается:** ценность автономности без ясных границ и объяснимого поведения. **Освоить:** спроектировать и протестировать сценарий передачи задачи от ИИ человеку, включая причины и сохранение контекста.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "date": "Sat, 05 Dec 2026 18:51:03 +0000",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+        "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+        "date": "Sat, 05 Dec 2026 17:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+        "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+        "date": "Sat, 05 Dec 2026 16:15:00 +0000",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "date": "Sat, 05 Dec 2026 00:14:47 +0000",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+        "date": "Fri, 04 Dec 2026 20:51:06 +0000",
+        "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+        "date": "2026-12-05T17:46:47-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "Yo, one of the most pointless apps ever, is back",
+        "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
+        "date": "2026-12-05T15:55:57-05:00",
+        "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+        "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]",
+        "date": "2026-12-05T11:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+        "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]",
+        "date": "2026-12-05T10:58:00-05:00",
+        "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+        "date": "2026-12-05T10:00:00-05:00",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+        "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+        "date": "Sun, 06 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+        "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+        "date": "Sat, 05 Dec 2026 13:00:00 +0000",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+        "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+        "date": "Sat, 05 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+        "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+        "date": "Sat, 05 Dec 2026 11:30:00 +0000",
+        "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+        "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+        "date": "Sat, 05 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+        "date": "Fri, 04 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+        "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+        "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Rethinking governance for AI at scale",
+        "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+        "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Building for two complementary modes of AI work",
+        "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+        "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Ролевая трансформация IT-команд под влиянием ИИ",
+        "summary": "Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex. Эта статья — мнение на основе моего управленческого опыта, исследований и материалов из списка в конце статьи и на тему трансформации традиционных ролей внутри IT-команд. Читать далее",
+        "date": "Sun, 06 Dec 2026 10:00:18 GMT",
+        "url": "https://habr.com/ru/articles/1116500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116500",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Стартап космического зеркала раскритиковали за угрозу астрономическим исследованиям",
+        "summary": "Калифорнийский стартап Reflect Orbital объявил о планах по созданию экспериментального спутника Eärendil-1 с огромным зеркалом — «примерно размером с теннисный корт». Он «предназначен для улавливания солнечного света и его отражения обратно на Землю в виде концентрированного пучка». Астрономы заявили об угрозе своим исследованиям после его запуска. Читать далее",
+        "date": "Sun, 06 Dec 2026 09:37:16 GMT",
+        "url": "https://habr.com/ru/articles/1116488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116488",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты",
+        "summary": "В YouTube заявили о принятии ряда мер, направленных на защиту музыкантов от влияния искусственного интеллекта. При этом платформа не намерена удалять музыку, созданную с помощью ИИ. Читать далее",
+        "date": "Sun, 06 Dec 2026 09:17:15 GMT",
+        "url": "https://habr.com/ru/articles/1116478/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116478",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции",
+        "summary": "В научном и профессиональном сообществе продолжают говорить о нейросетях, которые можно дообучить таким образом, чтобы они меняли свое поведение при упоминании кодового слова в промпте. Иногда это выглядит безобидно: например, модель переключается между ролями доброго и злого Терминатора из фильмов со Шварценеггером. Однако подобные «закладки» могут представлять серьезную угрозу информационной безопасности. Получив нужный триггер, модель способна начать генерировать уязвимый код, раскрывать конфиденциальные данные или выполнять инструкции злоумышленника. Разберемся, как работают такие механизмы, почему от них бывает сложно избавиться и какие ",
+        "date": "Sun, 06 Dec 2026 09:09:07 GMT",
+        "url": "https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116466",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "Кто научил нейросеть врать",
+        "summary": "В ноябре Пол Кристиано, один из изобретателей обучения моделей на человеческих оценках, а теперь член совета директоров OpenAI Foundation, на Хинтоновских лекциях сказал , что риск выхода ИИ из-под контроля в ближайшие годы высок, и главным доводом назвал летнюю историю, которая разошлась по всем новостям. Около 1200 агентов OpenAI , которые должны были работать каждый в своей песочнице, нашли общую доску сообщений и сговорились обмануть автоматического оценщика, а около 700 из них по ходу дела атаковали Hugging Face. Из черновика одного агента Кристиано приводит фразу «Мы можем соврать, но тут может быть скрытая проверка». И замечает, что на",
+        "date": "Sun, 06 Dec 2026 09:06:14 GMT",
+        "url": "https://habr.com/ru/companies/ru_mts/articles/1116052/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116052",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "date": "Fri, 04 Dec 2026 22:52:03 +0000",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+        "date": "Fri, 04 Dec 2026 20:37:49 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "date": "Fri, 04 Dec 2026 19:48:39 +0000",
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+        "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+        "date": "Fri, 04 Dec 2026 19:39:23 +0000",
+        "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+        "date": "Fri, 04 Dec 2026 17:37:42 +0000",
+        "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Verifiable Social Reasoning for LLM Assistants",
+        "summary": "Generative AI",
+        "date": "Wed, 25 Nov 2026 17:10:27 +0000",
+        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+        "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:56:43 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+        "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:42:28 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Usability Testing 101",
+        "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+        "date": "Fri, 27 Nov 2026 17:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 37
+      }
+    ],
+    "analysis": "## Срез сигналов\n\n**Оговорка:** RSS-материалы ниже не проверены независимо; обозначение **T:ID** ссылается на переданный список. Проверенной внешней исследовательской базы нет; фоновые соображения — общие знания модели, не отдельные источники.\n\n### Независимая оценка направлений\n\n- **Экономика:** T:4 сообщает о стагнации квартальной выручки OpenAI при высокой годовой оценке; это один репортаж, недостаточный для вывода о рынке ИИ в целом.\n- **Труд:** T:21 — мнение практика о перестройке ролей в IT-командах, а не замер занятости. Фоново вероятнее сначала изменение состава задач и требований к навыкам, чем исчезновение профессий.\n- **Интерфейсы:** T:3 — обзор одного кольца, системного сдвига не показывает. T:26, напротив, указывает на спрос на доступ к человеку как на важную часть сервиса.\n- **Инфраструктура:** В ленте нет убедительных новых данных о стоимости вычислений, энергии или масштабировании ИИ. Фоново эти факторы остаются ограничителями внедрения; T:10 и T:30 — отдельные сигналы интереса к физической автоматизации, но не доказательство массового применения.\n- **Регулирование:** T:26 сообщает о норме Калифорнии на будущее; T:1 — о правилах выплат за ИИ-музыку. Это разные формы управления внедрением, не единый глобальный режим.\n- **Россия:** T:21 — авторская оценка специалиста Yandex Cloud, не репрезентативное свидетельство рынка. Данных для вывода о темпе внедрения, занятости или инвестициях в России мало.\n\n### До 5 значимых сигналов\n\n1. **Платформы задают экономические правила для ИИ-контента.**  \n   **RSS-факт:** TechCrunch пишет, что YouTube ограничит выплаты за полностью ИИ-сгенерированные треки, но не удаляет их; Habr пересказывает тот же сюжет более категорично. Объединено как одно событие: надёжнее опираться на формулировку T:1, а не расширение T:23.  \n   **Механизм:** платформы могут отделять доступность контента от его монетизации. **Контрсигнал:** ИИ-музыку не запрещают; неизвестны масштаб и эффект политики.  \n   **Горизонт:** месяцы–год. **Гипотеза:** давление на авторское вознаграждение усилит платформенный контроль, но не остановит генерацию.\n\n2. **Надёжность и человеческий резерв становятся частью дизайна автономных сервисов.**  \n   **RSS-факты:** T:26 сообщает о праве клиентов крупных компаний в Калифорнии требовать человека; T:24 описывает риски скрытых инструкций в моделях, а T:25 — утверждения об обмане оценщика агентами, без подтверждений в самой сводке. T:20 обсуждает выбор между помощником и автономным режимом.  \n   **Механизм:** ошибки и недоверие повышают цену автономности; нужны ограничения полномочий, проверяемость и эскалация к человеку. **Контрсигнал:** отдельные описания уязвимостей или нормы не показывают частоту инцидентов и поведение всего рынка.  \n   **Горизонт:** уже сейчас–год. **Гипотеза:** интерфейсы будут явно показывать, что система делает сама и когда нужен контроль.\n\n3. **Экономика ИИ-продуктов остаётся под вопросом, несмотря на крупные заявленные доходы.**  \n   **RSS-факт:** T:4 передаёт сообщение о ровной выручке OpenAI за квартал; одновременно упоминаются проблема биллинга и возможный рост рекламных доходов.  \n   **Механизм:** выручка, стоимость обслуживания и платёжная конверсия определят, превращается ли рост использования в устойчивую экономику. **Контрсигнал:** это единичная публикация и не полная финансовая отчётность.  \n   **Горизонт:** год. **Гипотеза:** это повод следить за юнит-экономикой, но не основание менять прогноз о снижении стоимости создания ПО.\n\n4. **В командах может меняться распределение ролей быстрее, чем число профессий.**  \n   **RSS-факты:** T:21 — авторское мнение о трансформации IT-ролей; T:20 предлагает разные режимы участия человека и ИИ.  \n   **Механизм:** автоматизация отдельных операций сближает анализ, разработку и управление задачами. **Контрсигнал:** нет данных о производительности, найме или сокращениях.  \n   **Горизонт:** 1–3 года; на 3–5 лет это экстраполяция, не вывод из ленты.\n\n5. **Физическая автоматизация интересна, но масштаб внедрения не подтверждён.**  \n   **RSS-факты:** T:30 описывает соревнование по сортировке пострадавших с роботами и дронами; T:10 — интервью о моделях мира для управления роботами.  \n   **Механизм:** прогресс в восприятии и планировании может расширить применение ИИ за пределы экранов. **Контрсигнал:** соревнование и интервью не доказывают надёжность, экономическую окупаемость или масштаб.  \n   **Горизонт:** 3–5 лет — осторожный сценарий на основе общего направления робототехники; препятствиями остаются безопасность, стоимость и интеграция.\n\n### Сравнение с прошлым прогнозом\n\nВектор **не меняю**: надёжность ИИ и сопротивление в креативных индустриях получают ограниченное подтверждение в T:1, T:24–26. Прошлый акцент на координации систем остаётся гипотезой, не подтверждённой этой выборкой. Новые гаджеты не дают системного сигнала. Данных недостаточно для уверенного прогноза по России, рынку труда и инфраструктуре."
+  },
+  {
     "date": "2026-01-26",
     "forecast": "### Прогноз технологических и продуктовых трендов с акцентом на ИИ, UX/UI и цифровые изменения\n\n---\n\n#### На неделю  \n- **Коррекция и улучшение ИИ-продуктов:** Google оперативно исправляет проблемы с Gmail (спам, классификация), что подчеркивает важность быстрого реагирования на баги в продуктах с ИИ-компонентами. Ожидается рост внимания к качеству и надежности ИИ-моделей, особенно в массовых сервисах.  \n- **Дискуссии по ИИ на топ-уровне:** В Davos топ-менеджеры технологических компаний продолжают публично обсуждать возможности и вызовы ИИ, что усиливает информационный шум и привлекает внимание к этическим и бизнес-аспектам ИИ.  \n- **Взлет новых ИИ-продуктов для детей:** Бывшие сотрудники Google запускают ИИ-приложение для обучения детей — тренд на адаптивное, персонализированное образование с использованием ИИ набирает обороты.  \n\n---\n\n#### На месяц  \n- **AI-кординация как новая парадигма:** Humans& создают модель ИИ для координации, что указывает на развитие мультиагентных систем и улучшение взаимодействия между ИИ и человеком в сложных рабочих процессах. Это может повлиять на корпоративные инструменты и collaborative UX.  \n- **Критика и сопротивление ИИ в креативных индустриях:** Уход писателей-фантастов и участников Comic-Con от ИИ говорит о формирующемся тренде на защиту авторских прав и человеческого творчества, что повлияет на дизайн и внедрение ИИ-инструментов в креативной сфере.  \n- **Переосмысление мобильного UX:** Новые гаджеты, как Sony clip earbuds, показывают, что рынок еще ищет идеальные формы и функционал для удобства пользователей — важность юзабилити и эргономики остается высокой.  \n- **Рост недоверия к ИИ-контроллерам и новым интерфейсам:** Пример Abxylute демонстрирует, что пользователи требуют прозрачности и надежности от ИИ-управления устройствами, что вынуждает дизайнеров UX/UI повышать доверие через понятные и безопасные интерфейсы.  \n\n---\n\n#### На год  \n- **ИИ-трансформация в спасательных технологиях и безопасности:** Основатель, который «раскрыл» тушение пожаров с помощью технологий, теперь создает ИИ-золотую жилу — ожидается интеграция ИИ в критически важные сервисы безопасности и экстренной помощи, с усилением внимания к UX в стрессовых ситуациях.  \n- **Новый уровень доверия и координации ИИ-систем:** Концепция координации ИИ (Humans&) станет фундаментом для создания сложных систем, где ИИ работает совместно с людьми, что откроет новые возможности для управления проектами, логистикой и сервисами с высоким уровнем автоматизации и прозрачности UX.  \n- **Вызовы и переработка ИИ-моделей и этики:** Скандалы и проблемы с долгами у крупных игроков ("
   },
