@@ -28,6 +28,17 @@ with st.expander('Ручной тест генератора'):
 def show(record):
     st.caption(f"{record.get('date', 'Дата неизвестна')} · {record.get('model', 'Модель неизвестна')} · версия {record.get('version', 'не указана')}")
     st.markdown(record.get('forecast', ''))
+    layers = record.get('research_layers', {})
+    if layers:
+        with st.expander('Фундаментальная база выпуска'):
+            for name, prefix in [('world_model','W'),('trends','T')]:
+                layer=layers.get(name,{})
+                st.caption(f'{name}: {layer.get("updated_at", "не инициализирована")}')
+                for item in layer.get('items',[]):
+                    st.markdown(f'**{prefix}:{item["id"]} — {item["title"]}**')
+                    st.write(item['mechanism'], item['status'])
+                    for ev in item.get('evidence',[]):
+                        st.write(ev['excerpt'], ev['url'])
     sources = record.get('sources', [])
     if sources:
         with st.expander(f'Источники ({len(sources)})'):
