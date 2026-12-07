@@ -1,5 +1,310 @@
 [
   {
+    "date": "2026-12-07",
+    "forecast": "**Главный вектор:** Для продуктов с ИИ важнее становится не сам факт генерации, а доверие к происхождению контента и правилам доступа [7, 9, 13, 25, 28].\n\n**Что изменилось:** По сравнению с прошлым выпуском появились сигналы о недоверии к ИИ-контенту и автоматической оценке возраста, но они не подтверждают гипотезу о массовой передаче задач от ИИ человеку [7, 9, 13, 25, 28].\n\n- **Неделя —** Базовый сценарий: команды не будут массово менять интерфейсы из-за этих единичных сигналов; пересмотреть прогноз стоит при серии подтверждённых инцидентов с ИИ-контентом. **Уверенность: средняя.**\n- **Месяц —** Сервисы с большим объёмом пользовательского контента, вероятно, будут точечно ужесточать правила публикации или маркировки: Tidal удаляет ИИ-треки, а обсуждение игры выявило проблему нераскрытого ИИ-использования [13, 25, 28]. **Уверенность: низкая.**\n- **Год —** Ограничения доступа на основе оценки возраста могут появляться у отдельных платформ: механизм — автоматизация защиты подростков, риск — ошибки и снижение доверия [7]. **Уверенность: низкая.**\n- **3 года —** Базовый сценарий — продукты с ИИ будут конкурировать не только объёмом генерации, но и качеством отбора; избыток незаметных слушателям треков может повышать ценность кураторства [28]. Без базы W/T это слабая экстраполяция. **Уверенность: низкая.**\n- **5 лет —** Вероятно, ИИ закрепится в отдельных этапах разработки, но не следует из этого исчезновение профессий: кейс UI-тестов показывает лишь один способ автоматизации [24]. Пересмотр — при данных о распространённости и качестве таких систем. **Уверенность: низкая.**\n\n**Россия:** Habr показывает отдельные примеры локального ИИ-конвейера и агентского приложения [20, 22], но данных для оценки масштаба внедрения недостаточно.\n\n**Растёт в ценности:** кураторство и прозрачное происхождение контента. **Снижается:** объём генерации без отбора. **Освоить:** спроектировать маркировку ИИ-контента и проверить на пользовательском тесте, помогает ли она принять решение.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "The New York Times is acquiring Letterboxd for $330M",
+        "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+        "date": "Mon, 07 Dec 2026 14:35:25 +0000",
+        "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "LG’s battery business resumes partial production after cyberattack",
+        "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+        "date": "Mon, 07 Dec 2026 14:18:44 +0000",
+        "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+        "date": "Mon, 07 Dec 2026 14:09:15 +0000",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "date": "Sun, 06 Dec 2026 21:42:49 +0000",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "date": "Sun, 06 Dec 2026 17:05:00 +0000",
+        "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Xbox now lets you sign in with a Google or Apple account",
+        "summary": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a Microsoft account. \"Eligible […]",
+        "date": "2026-12-07T12:57:56-05:00",
+        "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "Reddit is now using age prediction globally",
+        "summary": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account […]",
+        "date": "2026-12-07T12:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+        "summary": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end to a potential blockbuster merger that, on the surface, appeared inevitable. […]",
+        "date": "2026-12-07T10:44:09-05:00",
+        "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Welcome to the age of AI paranoia",
+        "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+        "date": "2026-12-07T07:30:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+        "id": 9
+      },
+      {
+        "source": "Wired",
+        "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+        "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
+        "date": "Mon, 07 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "The Best Portable CD Players (2026)",
+        "summary": "Because it’s never been a better time to go analog.",
+        "date": "Mon, 07 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/best-portable-cd-player/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+        "summary": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
+        "date": "Mon, 07 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+        "date": "Sun, 06 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+        "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+        "date": "Sun, 06 Dec 2026 11:05:00 +0000",
+        "url": "https://www.wired.com/review/akai-mpc-sample/",
+        "id": 14
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+        "date": "Mon, 07 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+        "date": "Mon, 07 Dec 2026 11:21:08 +0000",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+        "date": "Fri, 04 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+        "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+        "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "id": 19
+      },
+      {
+        "source": "Habr",
+        "title": "Конвейер разведки на n8n с белым списком целей: 142 секунды, десять граблей и локальная 7B-модель",
+        "summary": "Собрал на n8n конвейер разведки: по одному запросу он проходит DNS, журналы сертификатов, Shodan InternetDB и базу CVE, по флагу запускает nmap и отдаёт собранные факты локальной модели qwen2.5 7B, которая пишет черновик отчёта. Пассивный прогон по scanme.nmap.org занял 142,5 с (медиана трёх прогонов), из них 89,6 с ушло на модель. Ниже схема, время по этапам, десять граблей и разбор того, что модель написала неправильно. После моей статьи о пентестировании (за внимание к которой очень благодарен) у меня появилась идея создать автоматизированную систему на базе полученного опыта. Большая часть времени уходила на повторный запуск одних и тех ж",
+        "date": "Mon, 07 Dec 2026 17:15:01 GMT",
+        "url": "https://habr.com/ru/articles/1117088/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117088",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Интуитивно понятный интерфейс",
+        "summary": "Всё-таки тут специфический ресурс, все айтишники, многие уже родились с компьютером под боком, это примерно такая же неотьемлемая часть жизни как стол, или там, ложка с вилкой. Причем для подавляющего большинства это компьютер с ОС семейства Окон: и дома, и в школе, и на работе - почти везде оно. А вы пробовали посмотреть на привычный компьютер, скажем так, со стороны? Как \"простой юзер\"? Контекст, для понимания: Давным-давно, в далекой , давно, в общем, я как раз застал этап появления и распространения Винды как основной ОС exUSSR. Был тем самым \"мальчиком по вызову\", который приезжал переустанавливать Windows, наизусть помнил, где какая нас",
+        "date": "Mon, 07 Dec 2026 17:06:56 GMT",
+        "url": "https://habr.com/ru/articles/1117086/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117086",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Первый взгляд на диктатора. Это я про Телеграм",
+        "summary": "Telegram выпустил Dictator, агента для Mac, к которому можно подключить свою подписку ChatGPT. Поставил его и обнаружил, что внутри крутится отдельный Debian с Hermes Agent. Разбираю, что лежит в виртуалке, какие права Dictator просит у macOS и сколько памяти и CPU он забирает в простое и в работе. Читать далее",
+        "date": "Mon, 07 Dec 2026 16:48:31 GMT",
+        "url": "https://habr.com/ru/articles/1116942/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116942",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Claude за 18 минут нашёл неисправный подшипник по 2-минутной записи звука машины: как это работает и где ошибётся",
+        "summary": "Машина начала странно гудеть, а очередь в сервис ждать ещё несколько дней. Теперь можно записать этот гул на телефон, отдать LLM-модели и прийти к мастеру не с «оно как-то гудит», а с гипотезой и вопросами. Один участник Reddit так и сделал: Claude по записи назвал задний подшипник ступицы, и мастерская наутро нашла то же самое. Я разобрал, как модель дошла до ответа, что эта история доказывает, а что нет, и как поставить такую задачу, чтобы ответ пригодился в сервисе. Читать далее",
+        "date": "Mon, 07 Dec 2026 15:40:08 GMT",
+        "url": "https://habr.com/ru/companies/syntx_ai/articles/1116998/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116998",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Как наш DSL помог нам написать больше 800 UI-тестов для Android с AI-агентами",
+        "summary": "Ввести промокод, нажать кнопку, проверить ошибку. Сам сценарий короткий, но сначала нужно подготовить пользователя, фича-флаги и ответы зависимостей. А потом повторить эту работу в следующем тесте. Расскажу, как мы собрали общую подготовку в BaseUiTest и свой Kotlin DSL. На примере промокода покажу, где подменять зависимости, когда нужны сетевые моки и почему следующий тест проще написать и разработчику, и AI-агенту. В конце поделюсь SDK и демопроектом, чтобы вы могли попробовать подход у себя. Читать далее",
+        "date": "Mon, 07 Dec 2026 15:23:34 GMT",
+        "url": "https://habr.com/ru/companies/uzum/articles/1094380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1094380",
+        "id": 24
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+        "date": "Mon, 07 Dec 2026 17:52:54 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+        "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
+        "date": "Mon, 07 Dec 2026 17:17:43 +0000",
+        "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "date": "Mon, 07 Dec 2026 16:00:39 +0000",
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+        "date": "Mon, 07 Dec 2026 14:27:44 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+        "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+        "date": "Mon, 07 Dec 2026 12:18:49 +0000",
+        "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+        "id": 29
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Verifiable Social Reasoning for LLM Assistants",
+        "summary": "Generative AI",
+        "date": "Wed, 25 Nov 2026 17:10:27 +0000",
+        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "id": 31
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+        "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:56:43 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+        "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:42:28 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Usability Testing 101",
+        "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+        "date": "Fri, 27 Nov 2026 17:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      }
+    ],
+    "analysis": "**Ограничение:** ниже — сигналы из предоставленной RSS-выборки, а не независимо проверенные события. Исследовательская база не подключена: ссылок W:ID/T:ID нет. Повторяющиеся сообщения объединены: о сделке Tesla–SpaceX — [3, 8], о мерах Tidal против ИИ-музыки — [13, 28]. Обзоры отдельных устройств исключены.\n\n**RSS-сигналы и оценка по областям**\n\n1. **Экономика продуктов:** RSS сообщает о покупке Letterboxd NYT за $330 млн и закрытии AI-конструктора Anything [1, 4]. Возможный механизм: медиакомпании покупают сообщества и нишевую аудиторию; небольшим AI-инструментам трудно удержать пользователей и отличаться от конкурентов. **Контрсигнал:** это две разные сделки, не доказательство общего тренда или причин закрытия Anything.\n\n2. **Контент и доверие:** Tidal, по сообщениям двух изданий, удаляет ИИ-треки; обсуждаются подозрения к ИИ-текстам в игре и нежелание части публики принимать ИИ-контент [9, 13, 25, 28]. Механизм — переизбыток контента повышает ценность отбора, происхождения и редакционной ответственности. **Контрсигнал:** платформенные правила не показывают, чего хочет вся аудитория; маркировку и происхождение контента трудно надёжно проверять.\n\n3. **Труд и разработка:** пример команды, использующей агентов и DSL для UI-тестов [24], указывает на автоматизацию конкретных этапов, не профессий. **Контрсигнал:** единичный кейс не измеряет экономию времени, качество и распространённость. Нет данных о занятости и зарплатах.\n\n4. **Интерфейсы и регулирование:** Reddit, согласно RSS, применяет возрастное предсказание для ограничения функций [7]; Xbox добавляет вход через Google и Apple [6]. Механизм — меньше трения при входе, но более автоматизированное управление доступом. **Контрсигналы:** ошибки оценки возраста, приватность и зависимость от внешних аккаунтов могут подорвать доверие. Это платформенные практики, не свидетельство нового закона.\n\n5. **Инфраструктура:** RSS сообщает о частичном возобновлении производства LG после кибератаки [2]. Это напоминание, что цифровой инцидент способен затронуть физические поставки. **Контрсигнал:** один случай не позволяет оценить частоту атак и масштаб ущерба.\n\n**Независимая оценка и горизонты**\n\n- **Неделя–месяц:** вектор прошлого прогноза сохраняется — контроль, доверие и возможность оспорить результат важнее одной лишь автономности. Нынешние материалы поддерживают тему доверия к ИИ-контенту [9, 13, 25, 28], но почти ничего не говорят о передаче задачи от ИИ человеку.\n- **Год:** вероятны более заметные правила платформ для публикации и доступа к контенту; это осторожный вывод из текущих примеров, не установленный тренд.\n- **3–5 лет:** фоновое знание и отраслевые тенденции, а не эти новости, поддерживают сценарий постепенного встраивания ИИ в отдельные рабочие задачи. Стоимость внедрения, проверка качества, безопасность и перестройка процессов будут тормозить переход. Исчезновение профессий из этого не следует.\n\n**Россия:** Habr описывает конвейер с локальной моделью [20] и агентское приложение [22]. Это примеры, не данные о масштабе внедрения. Отдельно оценить российские инвестиции, доступ к вычислениям, регулирование и рынок труда по этой ленте нельзя. **Уверенность в выводах по России низкая.**\n\n**Итог:** сильных системных сигналов мало. Главное обновление — не смена прогноза, а дополнительный акцент на проверяемости и доверии к ИИ-контенту."
+  },
+  {
     "date": "2026-12-06",
     "forecast": "**Главный вектор:** В продуктах с ИИ важнее становится не автономность сама по себе, а понятный контроль над действиями системы и возможность обратиться к человеку [20, 26].\n\n**Что изменилось:** Вектор прежний; новости дают ограниченные сигналы о контроле и монетизации ИИ-контента, но не подтверждают прежнюю гипотезу о координации систем [1, 20, 24–26].\n\n- **Неделя —** Новых системных сигналов нет: базовый сценарий — команды продолжат устранять заметные сбои ИИ, а не менять интерфейсные принципы; пересмотр — при подтверждённых массовых инцидентах. Механизм — цена ошибки в пользовательском сценарии. **Уверенность: средняя.**\n- **Месяц —** Платформы, вероятно, будут яснее разделять доступность ИИ-контента и его монетизацию: YouTube ограничивает выплаты за полностью ИИ-сгенерированные треки, но не удаляет их [1]. **Уверенность: средняя.**\n- **Год —** В клиентских сервисах станет заметнее явный переход от бота к человеку: калифорнийская норма предусматривает такую возможность с 2027 года [26]. Механизм — регуляторные требования и недоверие к автоматизации. **Уверенность: средняя.**\n- **3 года —** Вероятно, роли в продуктовых командах будут меняться быстрее, чем исчезать целые профессии: ИИ автоматизирует отдельные задачи и сближает работу над анализом, разработкой и управлением [T:21, T:20]. **Уверенность: низкая.**\n- **5 лет —** Роботы и дроны могут чаще включаться в специализированные сценарии реагирования, но массовое внедрение не следует из единичного соревнования и интервью [T:30, T:10]. Условие пересмотра — данные о надёжности и окупаемости. **Уверенность: низкая.**\n\n**Россия:** Данных для прогноза по рынку внедрения и занятости недостаточно; оценка о трансформации IT-ролей — мнение специалиста, не замер рынка [21].\n\n**Растёт в ценности:** проектирование контроля и эскалации к человеку. **Снижается:** ценность автономности без ясных границ и объяснимого поведения. **Освоить:** спроектировать и протестировать сценарий передачи задачи от ИИ человеку, включая причины и сохранение контекста.",
     "model": "gpt-6-luna",
