@@ -1,5 +1,318 @@
 [
   {
+    "date": "2026-12-08",
+    "forecast": "**Главный вектор:** Дизайн ИИ-продуктов смещается от генерации к управляемому редактированию и контролю действий — пока на уровне запусков, не доказанного массового внедрения [1, 6, 11].\n\n**С прошлого выпуска:** Фокус на происхождении контента и доверии сохраняется; новый сигнал — отдельный слой контроля действий агентов [1, 30].\n\n- **Неделя —** Команды вряд ли станут перестраивать интерфейсы из-за отдельных анонсов: запусков недостаточно, чтобы подтвердить спрос. **Уверенность: высокая.**\n- **Месяц —** В генераторах изображений вероятны точечные инструменты настройки стиля и правок: они дают пользователю больше контроля без перехода в отдельный редактор [6, 11]. **Уверенность: средняя.**\n- **Год —** При внедрении агентов в продукты команды будут чаще проверять границы разрешённых действий: безопасность становится отдельным продуктовым слоем, но широкое внедрение не подтверждено [1, 3]. **Уверенность: низкая.**\n- **3 года —** Базовый сценарий: делегирование задач дополнит экранные интерфейсы, а не заменит их; пересмотреть прогноз стоит при данных о регулярном использовании агентов вместо приложений. **Уверенность: низкая; проверенной базы W/T нет.**\n- **5 лет —** Базовый сценарий: голосовые и экранные способы взаимодействия сосуществуют; пересмотр — если независимые данные покажут устойчивый уход от экранов. Нынешние новости такого сдвига не подтверждают [3, 7]. **Уверенность: низкая; базы W/T нет.**\n\n**Россия:** Данных о фактическом масштабе внедрения недостаточно; цель довести парк промышленных роботов до 100 тыс. к 2030 году — план, а не результат [22].\n\n**Растёт в ценности:** контроль действий и редактируемость. **Снижается:** генерация без отбора. **Освоить:** спроектировать для агента запрос разрешений на конкретные действия и протестировать понятность сценария с пользователями.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+        "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
+        "date": "Tue, 08 Dec 2026 16:41:00 +0000",
+        "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+        "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+        "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+        "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Roblox brings its AI game creation tool Build to the US",
+        "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+        "date": "Tue, 08 Dec 2026 15:41:08 +0000",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+        "date": "Tue, 08 Dec 2026 14:56:14 +0000",
+        "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+        "date": "2026-12-08T12:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+        "date": "2026-12-08T11:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Amazon’s testing delivery robots that will carry packages to your door",
+        "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus […]",
+        "date": "2026-12-08T09:30:34-05:00",
+        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Roblox’s AI game-making tool is rolling out in the US",
+        "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier this year, initially making it […]",
+        "date": "2026-12-08T09:00:00-05:00",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "The Verge’s 2026 in review",
+        "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+        "date": "2026-12-08T08:35:49-05:00",
+        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+        "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+        "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+        "summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
+        "date": "Tue, 08 Dec 2026 13:00:00 +0000",
+        "url": "https://www.wired.com/review/commodore-callback-8020/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
+        "summary": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
+        "date": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Hinge’s CEO Wants You to Get Offline",
+        "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+        "date": "Tue, 08 Dec 2026 11:30:00 +0000",
+        "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+        "summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
+        "date": "Tue, 08 Dec 2026 11:30:00 +0000",
+        "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+        "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
+        "date": "Tue, 08 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why nostalgia and retro tech went mainstream this year",
+        "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…",
+        "date": "Tue, 08 Dec 2026 09:40:15 +0000",
+        "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+        "date": "Mon, 07 Dec 2026 18:28:21 +0000",
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+        "date": "Mon, 07 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "ИИ разгадал задачу тысячелетия, но люди не могут прочитать ее решение. Как нейросеть покоряет математику",
+        "summary": "Не поверите, но еще пару лет назад нейросети с трудом решали школьные олимпиады по математике. Сейчас все изменилось: Claude за 11 дней оцифровал доказательство Великой теоремы Ферма, модель OpenAI опровергла 80-летнюю гипотезу Эрдёша, а в ноябре ученые вместе с Claude представили сертифицированное доказательство легендарной гипотезы Римана. Читать далее",
+        "date": "Tue, 08 Dec 2026 17:22:21 GMT",
+        "url": "https://habr.com/ru/companies/speshu_ai/articles/1117620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117620",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "100 тысяч роботов и ни одного общего языка: что открытые стандарты меняют в маркетинге промавтоматизации",
+        "summary": "Парк промышленных роботов в России планируют нарастить до 100 тыс. единиц к 2030 году. Покромка при этом считает стоимость интеграции, поддержки и смены поставщика — и расстраивается. Открытые стандарты вроде PLCopen влияют на все три статьи расходов, но фраза «поддерживаем стандарт» без доказательств остается строчкой в каталоге. Ниже разбираю, что стандарт гарантирует и чего нет, а на личном кейсе показываю, как превратить открытость в проверяемое УТП. Едем дальше",
+        "date": "Tue, 08 Dec 2026 17:02:16 GMT",
+        "url": "https://habr.com/ru/articles/1117608/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117608",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Что такое ИИ-агент. Как он устроен, какие бывают, как создать и когда агент не нужен",
+        "summary": "ИИ-агент это программа на языковой модели, которая получает цель, сама выбирает следующий шаг, вызывает инструменты и проверяет результат. Чат-бот отвечает на вопрос. Скрипт выполняет шаги, которые записал человек. Агент решает по ходу работы, что делать дальше. В статье разбираю, чем агент отличается от нейросети, чат-бота и автоматизации, из чего он состоит, какие бывают виды, как его создать, что он стоит и где ломается. Данные на декабрь 2026, у внешних цифр указаны источник и год, остальные это мои замеры по логам. Слово «агент» сейчас вешают на всё подряд. Gartner в июне 2025 года назвал это «agent washing». Из тысяч поставщиков, заявля",
+        "date": "Tue, 08 Dec 2026 16:53:59 GMT",
+        "url": "https://habr.com/ru/articles/1117606/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117606",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Харнесс одибиливает LLM",
+        "summary": "Сегодня утром пришла рассылка на почту от HF, я, обычно, ознакамливаюсь с содержимым, если на первых трех местах есть что-то по моим интересам. И что же я увидел сегодня? Узнать",
+        "date": "Tue, 08 Dec 2026 16:42:08 GMT",
+        "url": "https://habr.com/ru/articles/1117600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117600",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "[Перевод] Как спроектировать кластер для LLM с триллионами параметров на 100 000 одновременных потоков",
+        "summary": "Я перевел статью Фарида Хана о том, как из памяти на один запрос получается расчет на 21 стойку. Под катом разберемся, почему промпты и ответы обрабатывают на разных стойках, зачем разделять короткие и длинные запросы и какие цифры еще предстоит подтвердить нагрузочным тестом. Читать далее",
+        "date": "Tue, 08 Dec 2026 16:30:03 GMT",
+        "url": "https://habr.com/ru/companies/cloud_ru/articles/1117354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117354",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The EV market isn't getting a fair shake in America",
+        "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+        "date": "Tue, 08 Dec 2026 15:00:12 +0000",
+        "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "date": "Tue, 08 Dec 2026 14:30:39 +0000",
+        "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+        "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+        "date": "Tue, 08 Dec 2026 14:00:17 +0000",
+        "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+        "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+        "date": "Mon, 07 Dec 2026 19:02:43 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+        "date": "Mon, 07 Dec 2026 17:52:54 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Verifiable Social Reasoning for LLM Assistants",
+        "summary": "Generative AI",
+        "date": "Wed, 25 Nov 2026 17:10:27 +0000",
+        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+        "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+        "date": "Tue, 08 Dec 2026 06:58:29 +0000",
+        "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+        "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:56:43 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+        "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:42:28 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 37
+      }
+    ],
+    "analysis": "## Вывод\n\nСильных сигналов немного: RSS показывает запуски и испытания, но почти не содержит независимых данных о масштабе внедрения, экономике или результатах. Проверенной исследовательской базы нет; ссылок W:ID или T:ID поэтому не привожу.\n\n### Независимый обзор направлений\n\n- **Экономика:** генеративные инструменты могут удешевлять создание контента и прототипов, но новости не показывают, превращается ли это в устойчивый спрос или доход.\n- **Труд:** наблюдаются автоматизация отдельных операций и помощь исполнителю, а не доказательства исчезновения профессий.\n- **Интерфейсы:** появляются функции делегирования и редактирования; данных о массовом уходе от экранных интерфейсов нет.\n- **Инфраструктура:** RSS не дает надежных сведений о стоимости вычислений, энергопотреблении или ограничениях мощностей. Статья о проектировании кластера — не доказательство развертывания [25].\n- **Регулирование и доверие:** заметны вопросы контроля действий ИИ и раскрытия его использования, но оснований говорить о новом общем правиле пока нет.\n- **Россия:** есть отраслевые публикации, но недостаточно независимых данных о темпах внедрения и доступности технологий.\n\n## Значимые сигналы\n\n1. **Контроль действий ИИ-агентов становится отдельным продуктовым слоем.** TechCrunch сообщает, что Formal привлекла $35 млн и ограничивает действия агентов на сетевом уровне [1]. Это может упростить безопасное внедрение агентов в организациях. **Контрсигнал:** один стартап и сообщение о клиентах не доказывают ни зрелости решений, ни широкого спроса. **Горизонт:** год; проверять по внедрениям и независимым оценкам безопасности.\n\n2. **Интерфейсы развиваются в сторону выполнения задач и управляемого редактирования, но не обязательно «без экранов».** Nori предлагает семейному пользователю планирование и бытовые действия [3]; Google — настройку стиля изображений и более редакторский интерфейс [6, 11]. **Контрсигнал:** удобство, точность и доверие могут удержать пользователей в привычных приложениях. **Горизонт:** месяц–год — точечные функции; 3–5 лет — возможное встраивание делегирования в приложения, не гарантированная смена парадигмы.\n\n3. **Инструменты снижают порог создания цифрового контента.** Roblox сообщает о запуске Build в США и о более чем 1,3 млн пользователей и 300 тыс. созданных игр [4, 9] — это заявление компании, а не независимая оценка. Возможный механизм: рост предложения и конкуренции за внимание. **Контрсигнал:** качество, модерация и обнаружение контента могут ограничить ценность массовой генерации. **Горизонт:** год.\n\n4. **Физическая автоматизация пока выглядит как помощь работнику в отдельных операциях.** Amazon испытывает роботов для переноса посылок от машины к дому, заявленная цель — освободить время водителя [8]. **Контрсигнал:** это испытание, не свидетельство масштабной экономии или замены труда. **Горизонт:** 1–3 года, если подтвердятся безопасность и экономика внедрения.\n\n5. **Прозрачность использования ИИ остается риском для доверия.** Paradox признала применение ИИ при написании текста игры после критики игроков; материал ставит под вопрос достаточность правил раскрытия на Steam [30]. **Контрсигнал:** единичный случай не предсказывает универсальные требования. **Горизонт:** месяц–год — вероятнее точечные споры и изменения практик.\n\n### Россия и сравнение с прошлым прогнозом\n\nПубликация Habr описывает планы довести парк промышленных роботов до 100 тыс. к 2030 году и обсуждает открытые стандарты [22]. Это план, не достигнутый результат; независимых данных о темпах и фактическом внедрении здесь нет. Материал об ИИ-агентах [23] — объяснительный, не свидетельство массового использования.\n\nПрежний вектор — доверие, происхождение контента и правила доступа — сохраняется. Нынешние новости добавляют к нему безопасность агентных действий [1], но не дают оснований менять прогноз или утверждать массовый переход к агентам. Ear Note объединил в один продуктовый сигнал не стал: обзоры одного устройства [2, 7] не показывают системного эффекта."
+  },
+  {
     "date": "2026-12-07",
     "forecast": "**Главный вектор:** Для продуктов с ИИ важнее становится не сам факт генерации, а доверие к происхождению контента и правилам доступа [7, 9, 13, 25, 28].\n\n**Что изменилось:** По сравнению с прошлым выпуском появились сигналы о недоверии к ИИ-контенту и автоматической оценке возраста, но они не подтверждают гипотезу о массовой передаче задач от ИИ человеку [7, 9, 13, 25, 28].\n\n- **Неделя —** Базовый сценарий: команды не будут массово менять интерфейсы из-за этих единичных сигналов; пересмотреть прогноз стоит при серии подтверждённых инцидентов с ИИ-контентом. **Уверенность: средняя.**\n- **Месяц —** Сервисы с большим объёмом пользовательского контента, вероятно, будут точечно ужесточать правила публикации или маркировки: Tidal удаляет ИИ-треки, а обсуждение игры выявило проблему нераскрытого ИИ-использования [13, 25, 28]. **Уверенность: низкая.**\n- **Год —** Ограничения доступа на основе оценки возраста могут появляться у отдельных платформ: механизм — автоматизация защиты подростков, риск — ошибки и снижение доверия [7]. **Уверенность: низкая.**\n- **3 года —** Базовый сценарий — продукты с ИИ будут конкурировать не только объёмом генерации, но и качеством отбора; избыток незаметных слушателям треков может повышать ценность кураторства [28]. Без базы W/T это слабая экстраполяция. **Уверенность: низкая.**\n- **5 лет —** Вероятно, ИИ закрепится в отдельных этапах разработки, но не следует из этого исчезновение профессий: кейс UI-тестов показывает лишь один способ автоматизации [24]. Пересмотр — при данных о распространённости и качестве таких систем. **Уверенность: низкая.**\n\n**Россия:** Habr показывает отдельные примеры локального ИИ-конвейера и агентского приложения [20, 22], но данных для оценки масштаба внедрения недостаточно.\n\n**Растёт в ценности:** кураторство и прозрачное происхождение контента. **Снижается:** объём генерации без отбора. **Освоить:** спроектировать маркировку ИИ-контента и проверить на пользовательском тесте, помогает ли она принять решение.",
     "model": "gpt-6-luna",
