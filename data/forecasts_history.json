@@ -1,5 +1,310 @@
 [
   {
+    "date": "2026-12-09",
+    "forecast": "**Главный вектор:** ИИ проникает в привычные интерфейсы и удешевляет создание прикладного ПО, но регулярное использование и экономический эффект пока не подтверждены [2, 3, 11].\n\n**С прошлого выпуска:** Контроль действий агентов остаётся важным; новый сигнал — развитие встроенных агентов и кастомных бизнес-приложений [2, 3, 11].\n\n- **Неделя —** Не перестраивать продуктовые сценарии из-за отдельных запусков: привычный интерфейс снижает порог пробы, но не доказывает устойчивый спрос [2]. **Уверенность: высокая.**\n- **Месяц —** Вероятны первые прототипы ПО под узкие внутренние процессы: ИИ снижает порог создания, а интеграция и сопровождение ограничивают масштаб [3, 15]. **Уверенность: средняя.**\n- **Год —** Команды, вероятно, будут уделять больше внимания проверке результатов ИИ и резервированию критичных данных: цена ошибки и цифровая зависимость подталкивают к мерам устойчивости [9, 14]. **Уверенность: средняя.**\n- **3 года —** Базовый сценарий: агенты дополняют приложения, а не вытесняют их; пересмотреть прогноз стоит при данных о регулярном делегировании задач вместо самостоятельной работы в приложениях. **Уверенность: низкая.**\n- **5 лет —** Базовый сценарий: темп внедрения ИИ будет зависеть не только от спроса, но и от доступности вычислений и энергии; пересмотр — при устойчивом снятии инфраструктурных ограничений [5]. **Уверенность: низкая.** Слои W/T не инициализированы, поэтому проверенной базы для долгосрочных выводов нет.\n\n**Россия:** Данных о фактическом масштабе внедрения недостаточно; опрос о работе с документами не следует считать репрезентативным [25].\n\n**Растёт в ценности:** проверка результата и проектирование контроля действий. **Снижается:** ценность прототипа без интеграции и поддержки. **Освоить:** спроектировать запрос подтверждения перед действием агента и проверить его понятность на пяти пользовательских тестах.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+        "date": "Wed, 09 Dec 2026 19:11:23 +0000",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+        "date": "Wed, 09 Dec 2026 17:50:19 +0000",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+        "date": "Wed, 09 Dec 2026 17:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+        "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+        "date": "Wed, 09 Dec 2026 16:33:45 +0000",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+        "date": "Wed, 09 Dec 2026 16:30:00 +0000",
+        "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+        "summary": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]",
+        "date": "2026-12-09T14:30:00-05:00",
+        "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+        "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
+        "date": "2026-12-09T13:31:46-05:00",
+        "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+        "date": "2026-12-09T13:20:18-05:00",
+        "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Kodak brings back microfilm as a backup against digital data loss",
+        "summary": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release […]",
+        "date": "2026-12-09T13:19:40-05:00",
+        "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "Polymarket says gambling on anything is a First Amendment right",
+        "summary": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied to it, as reported earlier […]",
+        "date": "2026-12-09T13:17:38-05:00",
+        "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+        "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+        "date": "Wed, 09 Dec 2026 19:45:00 +0000",
+        "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+        "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
+        "date": "Wed, 09 Dec 2026 17:25:52 +0000",
+        "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+        "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
+        "date": "Wed, 09 Dec 2026 14:00:00 +0000",
+        "url": "https://www.wired.com/review/amazon-bee-eclipse/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+        "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+        "date": "Wed, 09 Dec 2026 13:00:00 +0000",
+        "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+        "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
+        "date": "Wed, 09 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+        "date": "Wed, 09 Dec 2026 14:54:05 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+        "date": "Wed, 09 Dec 2026 14:22:13 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+        "date": "Wed, 09 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+        "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…",
+        "date": "Tue, 08 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "[Перевод] Почему мы до сих пор не перешли с Calico на Cilium в Kubernetes",
+        "summary": "Стоит ли менять сетевой стек Kubernetes ради прироста производительности, если при этом время обнаружения отказа узла может вырасти с долей секунды до полутора минут? На примере реальной production‑инфраструктуры сравниваем Calico, Calico VPP и Cilium и объясняем, почему с миграцией пока лучше повременить. Понять причины отказа",
+        "date": "Wed, 09 Dec 2026 18:35:25 GMT",
+        "url": "https://habr.com/ru/companies/otus/articles/1109314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109314",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов",
+        "summary": "Стартап MiniForge из Лос‑Анджелеса открыл сбор средств на MiniForge A4 — компактный фрезерный станок с ЧПУ. Он вырезает детали из заготовок по цифровой программе и может обрабатывать алюминий, медь, дерево и пластик. Читать далее",
+        "date": "Wed, 09 Dec 2026 18:27:33 GMT",
+        "url": "https://habr.com/ru/articles/1118118/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118118",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Вышел Visual Studio Code 1.150: цветные иконки и новый GPU-рендер текста",
+        "summary": "9 декабря Microsoft выпустила VS Code 1.150. Главные изменения: обновлённая тема иконок и экспериментальный GPU-рендер, который наконец перестал отличаться от классического. Основная часть релиза по-прежнему посвящена Agents-окну, но и привычный редактор не стоит на месте. Читать далее",
+        "date": "Wed, 09 Dec 2026 18:14:21 GMT",
+        "url": "https://habr.com/ru/articles/1118114/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118114",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "[Перевод] Жизненный цикл стартапа: от гаража до выхода",
+        "summary": "Что на самом деле означают стадии развития стартапа, кто финансирует каждую из них, почему компании привлекают много раундов, а не один, и почему провал - нормальный исход на любом этапе. О стартапах часто говорят так, будто это слово обозначает один тип компании. Это не так. Читать далее",
+        "date": "Wed, 09 Dec 2026 18:02:23 GMT",
+        "url": "https://habr.com/ru/articles/1083566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1083566",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "[СКРЫТО] в документах съедает рабочее время: как безопасно использовать ИИ для работы с документами",
+        "summary": "Разработчики давно научились выжимать максимум из нейросетей, они пишут с ними код, ищут ошибки, создают артефакты. У офисных сотрудников картина другая: согласно опросу hh.ru и Контур.Эгиды нейросети для работы пробовал каждый второй сотрудник офиса, но регулярно ими пользуется только каждый четвертый. Чаще всего у нейросетей просят банально найти информацию, максимум подсказать идею. А ведь нейросети могут куда больше, но этим почти никто не пользуется, а в некоторых компаниях служба информационной безопасности (ИБ) и вовсе запрещает любой ИИ. Обычно это связано с тем, что сотрудники сливают секретные и персональные данные, в связи с чем пе",
+        "date": "Wed, 09 Dec 2026 17:19:36 GMT",
+        "url": "https://habr.com/ru/companies/izimask/articles/1118104/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118104",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+        "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+        "date": "Wed, 09 Dec 2026 17:57:19 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+        "summary": "Review calls emissions an “indisputable danger to human health.”",
+        "date": "Wed, 09 Dec 2026 15:13:00 +0000",
+        "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+        "summary": "Microsoft hands migration control to IT administrators.",
+        "date": "Tue, 08 Dec 2026 23:09:00 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "date": "Tue, 08 Dec 2026 19:53:50 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "date": "Tue, 08 Dec 2026 19:44:47 +0000",
+        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 31
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+        "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+        "date": "Tue, 08 Dec 2026 06:58:29 +0000",
+        "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+        "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:56:43 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+        "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:42:28 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      }
+    ],
+    "analysis": "## Оценка сигнала\n\nПроверенной исследовательской базы и заполненных слоёв world model/trends нет: ссылок W:ID и T:ID для этого выпуска нет. Поэтому RSS ниже — **сообщения источников, а не независимо подтверждённые факты**; выводы и прогнозы — аналитические гипотезы.\n\n**Независимый разбор:**  \n- **Экономика:** удешевление разработки может стимулировать кастомные решения, но стоимость интеграции и поддержки никуда не исчезает.  \n- **Труд:** вероятнее перераспределение задач и рост требований к проверке результатов, чем исчезновение профессий.  \n- **Интерфейсы:** знакомые каналы снижают порог входа для агентов; доверие и контроль ограничивают делегирование.  \n- **Инфраструктура:** доступ к вычислениям, электроэнергии и устойчивым системам может тормозить рост.  \n- **Регулирование:** отдельные судебные споры показывают неопределённость границ, но не задают общего направления.  \n- **Россия:** локальная траектория может отличаться из-за доступа к технологиям и регулирования; данных о фактическом внедрении мало.\n\n## Значимые сигналы\n\n1. **Агенты идут к пользователю через привычные интерфейсы.** RSS сообщает о расширении Muse в Messenger и запуске Google AI-агентов; отдельный материал говорит о покупках через агентов [2, 11]. **Механизм:** меньше барьеров для пробного использования. **Контрсигнал:** это не данные о регулярном применении или доверии к покупкам. **Горизонт:** месяцы — больше встроенных сценариев; 3–5 лет — вероятнее сосуществование агентов и приложений, а не их замена.\n\n2. **ПО можно будет чаще создавать под конкретные процессы.** Стартап Hercules заявляет о создании кастомных бизнес-приложений с помощью ИИ; власти штата Нью-Йорк сообщили об использовании ИИ для разбора документов и правил [3, 15]. **Механизм:** ниже порог прототипирования и обработки рутины. **Контрсигнал:** инвестиции и заявления не доказывают экономию; безопасность, интеграция и сопровождение остаются затратами. **Горизонт:** год — больше экспериментов; 3–5 лет — возможное изменение состава задач в командах, но не автоматическое исчезновение ролей.\n\n3. **Вычисления упираются не только в капитал.** Exa сообщила о крупном раунде финансирования [1]; другой материал описывает ставки инвесторов на новый регион для дата-центров на фоне ограничений по энергии и сопротивления местных жителей [5]. **Механизм:** финансирование поддерживает расширение, но мощность и разрешения ограничивают темп. **Контрсигнал:** один раунд и один регион не показывают общую экономику отрасли. **Горизонт:** 3–5 лет; это ограничитель внедрения, не признак его остановки.\n\n4. **Растёт внимание к устойчивости данных и систем.** Kodak возобновляет производство микрофильма как резервного носителя — сюжеты дублируются [9, 26]. Wired также сообщает об обнаружении простого вредоносного ПО, которое, предположительно, было создано с ИИ [14]. **Механизм:** ценность резервирования и защиты может расти вместе с цифровой зависимостью. **Контрсигнал:** возвращение нишевого носителя не означает массового отказа от цифровых систем; связь вредоносного ПО с ИИ в заголовке не доказывает его роль. **Горизонт:** год и далее.\n\n5. **Правовые границы цифровых сервисов оспариваются, но исход неясен.** Polymarket подала иск в Юте; два материала об этом объединены [10, 12]. **Механизм:** классификация сервиса может влиять на его доступность и модель работы. **Контрсигнал:** позиция истца — не судебное решение и не общий прецедент для ИИ. **Горизонт:** месяцы–год; системность сигнала пока низкая.\n\n## Россия и сверка с прошлым прогнозом\n\nRSS о работе с документами в российских компаниях пересказывает опрос, но не даёт здесь оснований считать его репрезентативным [25]. Других сильных российских сигналов о масштабах внедрения в этой выборке нет.\n\n**С прошлого прогноза:** вектор сохраняется: агенты встраиваются в привычные интерфейсы, но доказательств массового отказа от приложений нет [2, 11]. Новое — более явные сигналы о кастомном ПО и ограничениях инфраструктуры [3, 5]. Контроль действий и доверие остаются важными, однако этот выпуск не подтверждает ускоренного массового перехода к делегированию."
+  },
+  {
     "date": "2026-12-08",
     "forecast": "**Главный вектор:** Дизайн ИИ-продуктов смещается от генерации к управляемому редактированию и контролю действий — пока на уровне запусков, не доказанного массового внедрения [1, 6, 11].\n\n**С прошлого выпуска:** Фокус на происхождении контента и доверии сохраняется; новый сигнал — отдельный слой контроля действий агентов [1, 30].\n\n- **Неделя —** Команды вряд ли станут перестраивать интерфейсы из-за отдельных анонсов: запусков недостаточно, чтобы подтвердить спрос. **Уверенность: высокая.**\n- **Месяц —** В генераторах изображений вероятны точечные инструменты настройки стиля и правок: они дают пользователю больше контроля без перехода в отдельный редактор [6, 11]. **Уверенность: средняя.**\n- **Год —** При внедрении агентов в продукты команды будут чаще проверять границы разрешённых действий: безопасность становится отдельным продуктовым слоем, но широкое внедрение не подтверждено [1, 3]. **Уверенность: низкая.**\n- **3 года —** Базовый сценарий: делегирование задач дополнит экранные интерфейсы, а не заменит их; пересмотреть прогноз стоит при данных о регулярном использовании агентов вместо приложений. **Уверенность: низкая; проверенной базы W/T нет.**\n- **5 лет —** Базовый сценарий: голосовые и экранные способы взаимодействия сосуществуют; пересмотр — если независимые данные покажут устойчивый уход от экранов. Нынешние новости такого сдвига не подтверждают [3, 7]. **Уверенность: низкая; базы W/T нет.**\n\n**Россия:** Данных о фактическом масштабе внедрения недостаточно; цель довести парк промышленных роботов до 100 тыс. к 2030 году — план, а не результат [22].\n\n**Растёт в ценности:** контроль действий и редактируемость. **Снижается:** генерация без отбора. **Освоить:** спроектировать для агента запрос разрешений на конкретные действия и протестировать понятность сценария с пользователями.",
     "model": "gpt-6-luna",
