@@ -1,5 +1,310 @@
 [
   {
+    "date": "2026-12-11",
+    "forecast": "**Главный вектор:** ИИ-агенты встраиваются в привычные приложения, но безопасность и контроль действий будут сдерживать делегирование [4, 5, 14, 22].\n\n**С прошлого выпуска:** Новые примеры — автоматическое применение навыков в Chrome и доступ к агенту через Google Messages; регулярное использование всё ещё не доказано [4, 5].\n\n- **Неделя —** Новые функции упростят пробу ИИ без установки отдельных приложений, но сами по себе не потребуют менять продуктовые сценарии; уверенность **высокая** [4, 5].\n- **Месяц —** Вероятны пилоты делегирования в творческих инструментах: агент встроен в рабочий контекст, однако качество и возможность отмены действий ограничат применение; уверенность **средняя** [14].\n- **Год —** Внедряя агентов, команды, вероятно, будут уделять больше внимания правам доступа и проверке действий: публикации об эксплуатации уязвимости и рисках MCP напоминают о цене ошибок; уверенность **средняя** [22, 26].\n- **3 года —** Базовый сценарий: агенты дополняют приложения, а не заменяют их, поскольку встроенный доступ снижает порог использования, но не доказывает надёжность делегирования; пересмотр — при данных о регулярном выполнении задач без вмешательства человека. Уверенность **низкая**.\n- **5 лет —** Базовый сценарий: контроль инфраструктуры останется одним из ограничителей масштабирования ИИ; сигнал о политике Nvidia единичный, пересмотр — если подобные ограничения станут типовой практикой поставщиков. Уверенность **низкая** [6, 11].\n\nДля долгосрочных выводов база W/T не подключена; прогнозы условные, опираются на доступные сигналы.\n\n**Россия:** Есть отдельные примеры локального применения ИИ и оборудования, но данных о масштабе рынка недостаточно [21, 24, 25].\n\n**Растёт в ценности:** проектирование безопасного делегирования. **Снижается:** ценность прототипа без интеграции и контроля. **Освоить:** спроектировать подтверждение перед действием агента и проверить его на пяти пользовательских тестах.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+        "date": "Thu, 10 Dec 2026 21:14:59 +0000",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+        "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+        "date": "Thu, 10 Dec 2026 21:09:57 +0000",
+        "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Allstate’s website is down again, while agents complain of continued outages",
+        "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+        "date": "Thu, 10 Dec 2026 19:18:10 +0000",
+        "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "date": "Thu, 10 Dec 2026 18:49:39 +0000",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+        "date": "Thu, 10 Dec 2026 16:39:55 +0000",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+        "date": "2026-12-10T16:28:16-05:00",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "The FCC has failed to whack DJI’s latest mole",
+        "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
+        "date": "2026-12-10T15:00:01-05:00",
+        "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+        "date": "2026-12-10T14:29:32-05:00",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "The Verge’s 2026 holiday gift guide for moms",
+        "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]",
+        "date": "2026-12-10T13:00:00-05:00",
+        "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "Cryptography for normies",
+        "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+        "date": "2026-12-10T12:37:01-05:00",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+        "date": "Thu, 10 Dec 2026 20:31:32 +0000",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Is Nvidia Too Big to Fail?",
+        "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+        "date": "Thu, 10 Dec 2026 19:58:19 +0000",
+        "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+        "date": "Thu, 10 Dec 2026 18:38:50 +0000",
+        "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+        "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+        "date": "Thu, 10 Dec 2026 14:00:00 +0000",
+        "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
+        "summary": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
+        "date": "Thu, 10 Dec 2026 12:30:00 +0000",
+        "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+        "date": "Thu, 10 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
+        "date": "Thu, 10 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+        "date": "Wed, 09 Dec 2026 14:54:05 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+        "date": "Wed, 09 Dec 2026 14:22:13 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+        "date": "Wed, 09 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "10 206 вакансий в РФ: статистика красных флагов и локальная LLM на одном ядре старого i7",
+        "summary": "Когда ищешь работу на обычных джоб-бордах, большая часть времени уходит на отсев одного и того же мусора: скрытый аутстафф, оформление по ИП вместо штата, перепубликации старых «зомби-вакансий» и описания без вилки. Крупные площадки зарабатывают на работодателях, поэтому подсвечивать такие риски соискателям им невыгодно. Чтобы не фильтровать это глазами, я собрал бесплатный агрегатор AntiHire, который парсит вакансии, прогоняет их через правила и локальную нейросеть, вешает красные флаги и считает индекс доверия (от 0 до 100). На днях база перевалила за 10 206 активных объявлений. Ниже две вещи: что реально происходит на рынке в цифрах и как ",
+        "date": "Thu, 10 Dec 2026 20:51:58 GMT",
+        "url": "https://habr.com/ru/articles/1118654/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118654",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Пентестим MCP",
+        "summary": "Все больше пользователей автоматизирует процессы в компаниях с помощью LLM, но не все при тестовых запусках помнят про безопасность. Попробуем разобраться как воспользоваться этим и получить доступ к устройствам в результате выполнения кода через MCP сервера. Читать далее",
+        "date": "Thu, 10 Dec 2026 19:45:08 GMT",
+        "url": "https://habr.com/ru/articles/1118642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118642",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Почему автотест проходит со второго раза? Пять опытов с одной кнопкой в Selenium и Playwright",
+        "summary": "Наверное, каждый, кто хоть раз занимался автоматизацией тестирования, знаком с удивительными лечебными свойствами кнопки Retry. Код не изменился, разработчики ничего не исправили, а красный тест каким-то образом стал зелёным. Чтобы разобраться в природе этого явления, я собрал небольшое веб-приложение, воспроизвёл пять причин нестабильности автотестов и провёл 200 запусков с использованием Selenium и Playwright. По дороге разберёмся с перерисовкой DOM, асинхронными запросами, CSS-анимациями, внутренними механизмами ожидания и выясним, почему иногда даже успешно выполненный клик становится причиной падения теста. Всё с исходным кодом, журналам",
+        "date": "Thu, 10 Dec 2026 19:02:22 GMT",
+        "url": "https://habr.com/ru/articles/1116846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116846",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "32 ГБ HBM2 за 32 тысячи рублей: MoE-модель на 35B со скоростью 60 ток/с на двух AMD Instinct MI50",
+        "summary": "Тяжёлые локальные нейросети дома упираются всегда в одно и то же: объём видеопамяти и её пропускную способность. Игровой карты на 8–16 ГБ для серьёзных задач мало — модели с длинным контекстом туда не лезут, а при выгрузке слоёв в оперативку по PCIe генерация превращается в мучительное ожидание. Пара б/у RTX 3090 на 48 ГБ — это бюджет за двести тысяч рублей. На вторичке есть старый, но всё ещё бодрый обходной путь: серверные ускорители AMD на архитектуре Vega 20 ( gfx906 ) — Instinct MI50 / MI60 и Radeon Pro VII. Две MI50 по 16 ГБ дают 32 ГБ HBM2 с пропускной способностью 1 ТБ/с на карту. Загвоздка в том, что AMD официально вычеркнула gfx906 ",
+        "date": "Thu, 10 Dec 2026 18:21:50 GMT",
+        "url": "https://habr.com/ru/articles/1118624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118624",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "RTT‑лог на К1921ВГ015 на Zephyr через upstream OpenOCD: и Да! J‑Link V9 с нами",
+        "summary": "RTT (Real‑Time Transfer) — фирменная технология SEGGER, которая давно стала стандартом де‑факто для отладочного вывода на микроконтроллерах: лог летит через отладчик в RAM‑буфер, ядро не блокируется, UART не нужен. На Cortex‑M это работает из коробки в J‑Link RTT Viewer. А теперь — отечественный микроконтроллер К1921ВГ015 (НИИЭТ, отладочная плата BlueBird‑VG015) с RISC‑V-ядром BM-310S6 от CloudBEAR. И тут выясняется, что: Читать далее",
+        "date": "Thu, 10 Dec 2026 18:20:39 GMT",
+        "url": "https://habr.com/ru/articles/1118622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118622",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+        "date": "Thu, 10 Dec 2026 21:02:53 +0000",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "summary": "Panos Panay hints at smart glasses and various form factors.",
+        "date": "Thu, 10 Dec 2026 19:48:22 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+        "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+        "date": "Thu, 10 Dec 2026 15:15:14 +0000",
+        "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+        "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+        "date": "Thu, 10 Dec 2026 15:00:00 +0000",
+        "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Google will spin up quantum computer at MIT in 2028",
+        "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+        "date": "Wed, 09 Dec 2026 20:36:12 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 31
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+        "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+        "date": "Tue, 08 Dec 2026 06:58:29 +0000",
+        "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+        "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:56:43 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+        "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
+        "date": "Wed, 02 Dec 2026 14:42:28 +0000",
+        "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      }
+    ],
+    "analysis": "## Сигналы\n\n**Факты из RSS** ниже — это сообщения источников, а не независимая проверка. Проверенная исследовательская база не подключена; слои W/T не инициализированы. Поэтому прогноз на 3–5 лет опирается преимущественно на общие отраслевые тенденции, а не на эти публикации.\n\n1. **ИИ встраивается в привычные интерфейсы и рабочие инструменты.** Chrome сможет автоматически применять сохранённые навыки, Instinct добавляет агента в Google Messages, Flora предлагает агента для творческих приложений [4, 5, 14]. **Механизм:** меньше переключений и проще пробовать делегирование. **Контрсигнал:** анонсы и доступность функций ещё не доказывают регулярное использование или экономию времени.\n\n2. **Инфраструктурный контроль может стать частью бизнес-модели поставщиков вычислений.** TechCrunch и Wired сообщают об одном событии: Nvidia намерена сохранять владение поставляемыми AI-системами для усиления контроля [6, 11]. **Механизм:** ограничения на перепродажу и использование могут укрепить управляемые облачные модели. **Контрсигнал:** один случай, связанный с контрабандой чипов, не означает общего перехода отрасли.\n\n3. **Капитал по-прежнему готов финансировать специализированный ИИ.** Rogo, по сообщению TechCrunch, привлёк $400 млн при оценке $3,75 млрд [2]. **Механизм:** доступ к капиталу ускоряет развитие вертикальных продуктов. **Контрсигнал:** оценка компании не подтверждает прибыльность, широкое внедрение или устойчивый спрос.\n\n4. **Риски цифровой эксплуатации остаются практическим ограничителем.** Ars Technica сообщает о массовой эксплуатации уязвимости Windows [26]; статья на Habr описывает атаки через MCP-серверы [22]. **Механизм:** чем больше процессов подключают к ПО и агентам, тем важнее права доступа, изоляция и контроль действий. **Контрсигнал:** материал об MCP — разбор возможного сценария, не свидетельство масштабного инцидента именно с агентами.\n\n5. **Российские примеры указывают на локальные и экономные способы работы с ИИ, но не на масштаб рынка.** Habr приводит пользовательский агрегатор вакансий с локальной моделью, домашний запуск модели на старых ускорителях и пример отечественного микроконтроллера [21, 24, 25]. **Контрсигнал:** это отдельные публикации; данных о распространённости, спросе и производственных объёмах нет.\n\n## Оценка по направлениям\n\n**Экономика:** снижение стоимости создания ПО остаётся правдоподобным фоном, но RSS не показывает подтверждённой отдачи от внедрений. **Труд:** фактов о сокращении профессий нет; по общему представлению автоматизация чаще меняет состав задач, а не мгновенно упраздняет специальности. **Интерфейсы:** признаки перехода от отдельного чат-окна к функциям внутри привычных сервисов есть, но устойчивое делегирование не доказано. **Инфраструктура:** контроль вычислений и киберриски могут сдерживать масштабирование. **Регулирование:** новость о Nvidia — сигнал усиления контроля поставок, не основание обобщать на всё регулирование. **Россия:** доступной информации недостаточно, чтобы оценить отличие траектории от глобальной.\n\n## Горизонты и сравнение с прошлым прогнозом\n\n- **Неделя —** отдельные встроенные функции расширят доступ к ИИ; перестраивать сценарии без данных об использовании преждевременно.  \n- **Месяц —** вероятны новые пилоты делегирования в браузерах и рабочих инструментах; проверять качество, права и возможность отмены действий.  \n- **Год —** безопасность и управляемый доступ к инфраструктуре могут стать заметнее в закупках и внедрении; RSS пока даёт лишь ограниченные сигналы.  \n- **3–5 лет —** базовый сценарий: агенты дополняют приложения, а не быстро заменяют их; автоматизация меняет задачи неравномерно. Вычисления, энергия, доверие и регулирование остаются возможными ограничителями. Для России прогноз менее уверен из-за нехватки данных.\n\n**Сравнение:** вектор прошлого прогноза не меняется: встроенные агенты развиваются, но доказательств регулярного делегирования и экономического эффекта всё ещё мало. Новое уточнение — больше внимания к контролю инфраструктуры и безопасности."
+  },
+  {
     "date": "2026-12-09",
     "forecast": "**Главный вектор:** ИИ проникает в привычные интерфейсы и удешевляет создание прикладного ПО, но регулярное использование и экономический эффект пока не подтверждены [2, 3, 11].\n\n**С прошлого выпуска:** Контроль действий агентов остаётся важным; новый сигнал — развитие встроенных агентов и кастомных бизнес-приложений [2, 3, 11].\n\n- **Неделя —** Не перестраивать продуктовые сценарии из-за отдельных запусков: привычный интерфейс снижает порог пробы, но не доказывает устойчивый спрос [2]. **Уверенность: высокая.**\n- **Месяц —** Вероятны первые прототипы ПО под узкие внутренние процессы: ИИ снижает порог создания, а интеграция и сопровождение ограничивают масштаб [3, 15]. **Уверенность: средняя.**\n- **Год —** Команды, вероятно, будут уделять больше внимания проверке результатов ИИ и резервированию критичных данных: цена ошибки и цифровая зависимость подталкивают к мерам устойчивости [9, 14]. **Уверенность: средняя.**\n- **3 года —** Базовый сценарий: агенты дополняют приложения, а не вытесняют их; пересмотреть прогноз стоит при данных о регулярном делегировании задач вместо самостоятельной работы в приложениях. **Уверенность: низкая.**\n- **5 лет —** Базовый сценарий: темп внедрения ИИ будет зависеть не только от спроса, но и от доступности вычислений и энергии; пересмотр — при устойчивом снятии инфраструктурных ограничений [5]. **Уверенность: низкая.** Слои W/T не инициализированы, поэтому проверенной базы для долгосрочных выводов нет.\n\n**Россия:** Данных о фактическом масштабе внедрения недостаточно; опрос о работе с документами не следует считать репрезентативным [25].\n\n**Растёт в ценности:** проверка результата и проектирование контроля действий. **Снижается:** ценность прототипа без интеграции и поддержки. **Освоить:** спроектировать запрос подтверждения перед действием агента и проверить его понятность на пяти пользовательских тестах.",
     "model": "gpt-6-luna",
