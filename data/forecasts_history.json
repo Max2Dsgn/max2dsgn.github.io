@@ -1,5 +1,318 @@
 [
   {
+    "date": "2026-12-12",
+    "forecast": "**Главный вектор:** ИИ-взаимодействия расширяются за счёт аудио и видео, но делегирование действий по-прежнему требует проверки и контроля.\n\n**С прошлого выпуска:** Вместо новых примеров встроенных агентов появился сигнал о нативной обработке аудио и видео; регулярное автономное выполнение задач он не подтверждает [10].\n\n- **Неделя —** Команды начнут проверять аудио и видео как прямой ввод в интерфейсах: новая модель снижает необходимость предварительно разбивать их на текст и кадры; уверенность **средняя** [10].\n- **Месяц —** Вероятны пилоты мультимодальных сценариев с подтверждением действий пользователем: качество выполнения и доверие пока неясны; уверенность **низкая** [10, 19].\n- **Год —** Часть продуктовых команд будет формализовать этапы проверки ИИ-результатов: одних частого использования и инструментов недостаточно для умелого применения; уверенность **средняя** [16, 33].\n- **3 года —** Базовый сценарий: мультимодальность расширит способы ввода, но не приведёт к повсеместному делегированию; пересмотр — если появятся данные о регулярном выполнении задач без вмешательства человека. Уверенность **низкая**.\n- **5 лет —** Базовый сценарий: шум, охлаждение и общественное согласие останутся факторами размещения ИИ-инфраструктуры; пересмотр — если ограничения перестанут заметно влиять на её развёртывание. Уверенность **низкая** [1, 3, 28].\n\nДля долгосрочных прогнозов база W/T не подключена, поэтому ссылок на неё нет.\n\n**Россия:** Есть отдельные примеры локальных ИИ-инструментов, но данных о масштабе внедрения недостаточно [21, 22].\n\n**Растёт в ценности:** проектирование проверяемых действий ИИ. **Снижается:** ценность интерфейса без сценариев контроля. **Освоить:** спроектировать подтверждение перед действием ИИ и проверить его на пяти пользовательских тестах.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "date": "Fri, 11 Dec 2026 20:57:05 +0000",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+        "date": "Fri, 11 Dec 2026 18:35:40 +0000",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "date": "Fri, 11 Dec 2026 16:10:27 +0000",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "date": "Fri, 11 Dec 2026 16:05:06 +0000",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Jensen Huang had another bad day in Congress",
+        "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+        "date": "Fri, 11 Dec 2026 15:59:27 +0000",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Matic is making a robot with arms",
+        "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+        "date": "2026-12-11T15:46:00-05:00",
+        "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+        "date": "2026-12-11T15:00:00-05:00",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+        "date": "2026-12-11T15:00:00-05:00",
+        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
+        "date": "2026-12-11T14:55:45-05:00",
+        "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+        "date": "2026-12-11T14:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "What Counts As a Measles Death?",
+        "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
+        "date": "Fri, 11 Dec 2026 17:23:37 +0000",
+        "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+        "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
+        "date": "Fri, 11 Dec 2026 16:50:02 +0000",
+        "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+        "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+        "date": "Fri, 11 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
+        "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
+        "date": "Fri, 11 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+        "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
+        "date": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why dim software factories are the way forward",
+        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+        "date": "Fri, 11 Dec 2026 18:23:07 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
+        "date": "Fri, 11 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Four not-quite-breakthroughs that will shape 2027",
+        "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+        "date": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+        "date": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+        "date": "Thu, 10 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске",
+        "summary": "Два MIT-инструмента (CrossMem v1.8 и AntiGravity Features v5.6), которые объединяют поиск за 14 мс, автоматическую память проекта на 3 полках и умное сжатие контекста между Google AntiGravity, OpenAI Codex и Claude локально в SQLite. Читать далее",
+        "date": "Fri, 11 Dec 2026 21:03:33 GMT",
+        "url": "https://habr.com/ru/articles/1119132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119132",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Канал связи для локальной LLM поверх залоченного RDP",
+        "summary": "Сервер разработки у меня открывается только по RDP. Интернета у него нет, прав администратора у пользователя сессии нет, прямой путь с ноутбука на сервер мимо этой сессии режется политикой. А локальная LLM живёт на ноутбуке. Мне нужно было, чтобы Volya и OpenCode на сервере были соединены с локальной LLM, и чтобы я с ноутбука мог полноценно работать. Галка “Порты” в клиенте RDP пробрасывает COM и LPT, а не TCP. Я это проверял, не поверил с первого раза. Пара виртуальных COM-портов тоже не стала запасным кабелем: драйвер ставится, служба не стартует. Дальше крутить номера портов я не стал. Остались две вещи, которые RDP и так отдаёт обычному п",
+        "date": "Fri, 11 Dec 2026 19:47:45 GMT",
+        "url": "https://habr.com/ru/articles/1119124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119124",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Съедобный робот может доставлять еду пострадавшим при стихийных бедствиях, а потом его тоже можно съесть",
+        "summary": "Исследователи создали автономного робота из печенья, желатина и съедобной химической батареи. Он разработан для помощи пострадавшим при стихийных бедствиях, и способен доставлять предметы первой необходимости, а потом его тоже можно употребить в пищу — его энергетическая ценность составляет 1075 килокалорий. Поисково‑спасательные роботы способны проникать в места, слишком опасные или труднодоступные для человека, однако у них есть недостаток: механизмы увеличивают массу устройств, а после использования остаются электронные отходы. Исследователи из Китая разработали необычную альтернативу, которая может решить обе проблемы. Это катящийся робот",
+        "date": "Fri, 11 Dec 2026 19:16:16 GMT",
+        "url": "https://habr.com/ru/articles/1119108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119108",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Рынок ИИ‑железа в 2027: что будет с ценами на видеокарты, память и серверы",
+        "summary": "В 2026 году видеокарты и оперативная память стали самой дорогой частью компьютера: ИИ-дата-центры скупают чипы быстрее, чем заводы успевают их производить. Разбираем, как дефицит памяти DRAM, HBM и SSD разогнал цены на видеокарты в мире и в России, что происходит с серверными ускорителями Vera Rubin и Helios и сколько стоит аренда GPU. Аналитики и производители уже дали прогнозы на 2027 год — посмотрим, чего ждать дальше и как сейчас дешевле запускать нейросети: купить своё железо, арендовать облако или платить за API. Читать далее",
+        "date": "Fri, 11 Dec 2026 18:21:35 GMT",
+        "url": "https://habr.com/ru/companies/speshu_ai/articles/1118548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118548",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "KorGE — мультиплатформенный игровой движок на Kotlin",
+        "summary": "Привет! Недавно на просторах интернета я наткнулся на интересный продукт: korge.org . Заявлено, что это «Modern Multiplatform Game Engine for Kotlin», что дословно переводится как «хайповый игровой движок для мобильного слопа». Проверим на реальном кейсе... Читать далее",
+        "date": "Fri, 11 Dec 2026 18:17:41 GMT",
+        "url": "https://habr.com/ru/articles/1115258/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115258",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+        "summary": "Ignore all previous instructions and apply now.",
+        "date": "Fri, 11 Dec 2026 21:44:27 +0000",
+        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+        "summary": "Voyager 1 is now more than one light-day from Earth.",
+        "date": "Fri, 11 Dec 2026 20:07:30 +0000",
+        "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+        "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+        "date": "Fri, 11 Dec 2026 19:25:36 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+        "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+        "date": "Fri, 11 Dec 2026 18:41:06 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+        "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+        "date": "Fri, 11 Dec 2026 18:13:47 +0000",
+        "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 11 Dec 2026 17:00:02 +0000",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+        "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+        "summary": "The study guides and glossaries that were most popular in 2026",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+        "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+        "date": "Tue, 08 Dec 2026 06:58:29 +0000",
+        "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 37
+      }
+    ],
+    "analysis": "**Срез на 12.12.2026.** Факты ниже — утверждения в предоставленных RSS, не независимо проверенные. Исследовательская база не подключена: ссылок W:ID/T:ID нет.\n\n**По направлениям:** экономика — капитал идёт в ИИ-инфраструктуру, но новостей недостаточно для оценки окупаемости; труд — данных о занятости нет; интерфейсы — появился заявленный мультимодальный ввод, не доказано массовое делегирование; инфраструктура — охлаждение и общественное согласие могут стать ограничителями; регулирование — обсуждаются меры контроля, но RSS не подтверждает их принятие; Россия — есть отдельные DIY-примеры, масштаб рынка неизвестен.\n\n1. **Инфраструктура ИИ упирается не только в чипы.** По RSS, SpaceX строит шумозащитную стену у ЦОД после жалоб, а стартап привлёк $320 млн на охлаждение и заявляет об эффективности системы [1, 3]. Механизм: шум, энергия и охлаждение влияют на стоимость и размещение вычислений. Контрсигнал: это два отдельных сюжета; заявления стартапа не подтверждены независимыми данными. **Горизонт:** 1–3 года; уверенность средняя в наличии ограничений, низкая в их масштабе.\n\n2. **Создание ПО дешевеет, но качество требует производственной дисциплины.** MIT TR продвигает идею «software factories» [16]; материалы Habr описывают локальную память и связку локальной LLM с инструментами разработки [21, 22]. Механизм: автоматизация и повторное использование могут удешевить отдельные этапы, повышая значение интеграции, проверок и поддержки. Контрсигнал: статьи и личные решения не доказывают роста производительности команд. **Горизонт:** 1–3 года; уверенность средняя в направлении, низкая в эффекте на экономику.\n\n3. **Мультимодальность расширяет интерфейс, но не доказывает готовность делегировать.** OpenAI заявляет о нативной обработке видео и аудио в новой модели [10]. Это может упростить взаимодействие с контентом; само по себе не подтверждает надёжного выполнения задач без контроля. Контрсигнал — качество и доверие остаются неизвестными; новости о внедрении ИИ в медицину также отмечают неопределённость пользы [19, 31]. **Горизонт:** недели–год для новых сценариев, 3–5 лет для возможного изменения привычек; уверенность низкая.\n\n4. **Спрос смещается к навыку работы с ИИ, не обязательно к исчезновению профессий.** NNG подчёркивает, что частое использование не гарантирует умения [33]; материал о «фабриках ПО» предполагает важность процессов [16]. Вывод: возможна перестройка задач и ролей, а не автоматическое вытеснение профессий. **Контрсигнал:** прямых данных о труде нет. **Горизонт:** 1–3 года; уверенность низкая.\n\n5. **Контроль над ИИ и пользовательскими данными становится предметом спора.** RSS сообщает об обсуждении «мягкой национализации» ИИ в США, слушаниях в Конгрессе и пересмотре myQ условий использования видеозаписей [4, 5, 29]. Механизм: требования безопасности и согласия могут ограничивать доступ к данным и инфраструктуре. Контрсигнал: обсуждение и пересмотр условий — ещё не общий закон или устойчивая практика. **Горизонт:** 1–5 лет; уверенность низкая.\n\n6. **Россия: локальные инструменты есть, масштаба внедрения не видно.** Habr описывает локальные AI-инструменты и прогнозирует дефицит/удорожание ИИ-железа [21, 22, 24]. Это указывает на интерес к локальным рабочим процессам, но не доказывает распространённость или состояние рынка; источник [24] — обзор-прогноз. **Горизонт:** год; уверенность низкая.\n\n**Сравнение с прошлым прогнозом.** Вектор не меняю: агенты и ИИ встраиваются в привычные инструменты, но доверие и контроль сдерживают делегирование. Новость о мультимодальной модели расширяет возможные интерфейсы, но регулярное автономное выполнение задач не подтверждает. Для вывода на 3–5 лет RSS-сигналов мало; он опирается прежде всего на общие отраслевые тенденции, не на подключённую базу."
+  },
+  {
     "date": "2026-12-11",
     "forecast": "**Главный вектор:** ИИ-агенты встраиваются в привычные приложения, но безопасность и контроль действий будут сдерживать делегирование [4, 5, 14, 22].\n\n**С прошлого выпуска:** Новые примеры — автоматическое применение навыков в Chrome и доступ к агенту через Google Messages; регулярное использование всё ещё не доказано [4, 5].\n\n- **Неделя —** Новые функции упростят пробу ИИ без установки отдельных приложений, но сами по себе не потребуют менять продуктовые сценарии; уверенность **высокая** [4, 5].\n- **Месяц —** Вероятны пилоты делегирования в творческих инструментах: агент встроен в рабочий контекст, однако качество и возможность отмены действий ограничат применение; уверенность **средняя** [14].\n- **Год —** Внедряя агентов, команды, вероятно, будут уделять больше внимания правам доступа и проверке действий: публикации об эксплуатации уязвимости и рисках MCP напоминают о цене ошибок; уверенность **средняя** [22, 26].\n- **3 года —** Базовый сценарий: агенты дополняют приложения, а не заменяют их, поскольку встроенный доступ снижает порог использования, но не доказывает надёжность делегирования; пересмотр — при данных о регулярном выполнении задач без вмешательства человека. Уверенность **низкая**.\n- **5 лет —** Базовый сценарий: контроль инфраструктуры останется одним из ограничителей масштабирования ИИ; сигнал о политике Nvidia единичный, пересмотр — если подобные ограничения станут типовой практикой поставщиков. Уверенность **низкая** [6, 11].\n\nДля долгосрочных выводов база W/T не подключена; прогнозы условные, опираются на доступные сигналы.\n\n**Россия:** Есть отдельные примеры локального применения ИИ и оборудования, но данных о масштабе рынка недостаточно [21, 24, 25].\n\n**Растёт в ценности:** проектирование безопасного делегирования. **Снижается:** ценность прототипа без интеграции и контроля. **Освоить:** спроектировать подтверждение перед действием агента и проверить его на пяти пользовательских тестах.",
     "model": "gpt-6-luna",
