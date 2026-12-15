@@ -1,5 +1,318 @@
 [
   {
+    "date": "2026-12-15",
+    "forecast": "**Главный вектор:** Интерфейсы ИИ переходят от ответов к выполнению действий, но надёжность и контроль пока сдерживают автономность.\n\n**С прошлого выпуска:** Новые агенты и управление компьютером делают делегирование задач заметнее, однако массового внедрения сигналы не подтверждают [3, 8, 12, 29].\n\n- **Неделя —** Команды начнут проверять голосовое управление в узких сценариях: новые инструменты позволяют агенту действовать прямо в приложениях; уверенность **средняя** [3, 8].\n- **Месяц —** Американские маркетплейсы, вероятно, подготовят интерфейсы маркировки товаров и продавцов: FCC анонсировала требование с дедлайном в июне 2027 года; уверенность **низкая** [7].\n- **Год —** В корпоративных продуктах вырастет спрос на надёжность и интеграции, а не только на новые ИИ-функции: инвестиции в сервисы и инфраструктуру соседствуют с проблемами восстановления облака; уверенность **средняя** [2, 5, 26].\n- **3 года —** Базовый сценарий: дизайн агентных функций будет включать обработку ошибок и передачу контроля человеку, поскольку автономность упирается в доступы и ответственность. Пересмотр — при доказательствах устойчивой работы без дополнительных проверок; уверенность **низкая**. Ссылок W/T в базе нет.\n- **5 лет —** Базовый сценарий: экраны сохранятся рядом с голосовым делегированием, особенно для важных действий; пересмотр — если агенты докажут надёжность в реальных рабочих процессах. Уверенность **низкая**. Ссылок W/T в базе нет.\n\n**Россия:** Отдельные публикации о локальных LLM и инструментах разработки не показывают масштаб внедрения или влияние на рынок труда; данных недостаточно [21, 22, 24].\n\n**Растёт в ценности:** проектирование разрешений, контроля и восстановления после ошибок. **Снижается:** ценность интерфейса, который только красиво формулирует ответы. **Освоить:** составить схему состояний агентного действия — доступ, подтверждение, ошибка, отмена и передача человеку.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+        "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+        "date": "Mon, 14 Dec 2026 23:13:28 +0000",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "summary": "Perplexity's pivot to enterprise AI is working.",
+        "date": "Mon, 14 Dec 2026 20:41:52 +0000",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "date": "Mon, 14 Dec 2026 19:38:11 +0000",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "date": "Mon, 14 Dec 2026 19:32:28 +0000",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+        "date": "Mon, 14 Dec 2026 19:20:57 +0000",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Kodiak launches daily driverless freight runs in Texas",
+        "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+        "date": "2026-12-14T17:00:00-05:00",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "One label is about to change how you shop online",
+        "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
+        "date": "2026-12-14T14:41:50-05:00",
+        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+        "date": "2026-12-14T14:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+        "date": "2026-12-14T13:32:19-05:00",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+        "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+        "date": "2026-12-14T12:37:01-05:00",
+        "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+        "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+        "date": "Mon, 14 Dec 2026 23:36:08 +0000",
+        "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Google Takes on Meta’s Muse With Gemini Agent",
+        "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+        "date": "Mon, 14 Dec 2026 17:01:57 +0000",
+        "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+        "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+        "date": "Mon, 14 Dec 2026 12:00:00 +0000",
+        "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+        "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+        "date": "Mon, 14 Dec 2026 11:30:00 +0000",
+        "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+        "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+        "date": "Sun, 13 Dec 2026 12:04:00 +0000",
+        "url": "https://www.wired.com/review/rocco-essential-fridge/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The AI clone economy",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+        "date": "Mon, 14 Dec 2026 18:07:49 +0000",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
+        "date": "Mon, 14 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+        "date": "Mon, 14 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why dim software factories are the way forward",
+        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+        "date": "Fri, 11 Dec 2026 18:23:07 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
+        "date": "Fri, 11 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "От чата с AI-финансовым аналитиком до сервиса",
+        "summary": "Не так давно вышло обновление версии кодингового агента Opencode, который я использую в своих проектах. Новая версия 2.0 получила в том числе такие полезные для меня обновления, как возможность открывать созданные файлы .html или .md на просмотр внутри десктопа самого агента, единый сервер desktop- и cli-версий, и запуск агентов по расписанию. Читать далее",
+        "date": "Mon, 14 Dec 2026 19:50:59 GMT",
+        "url": "https://habr.com/ru/articles/1120088/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120088",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Фронтенд скорее мёртв",
+        "summary": "Моя должность в компании всё ещё называется Frontend Engineer, но за последний год я занимался фронтовыми задачами не больше 10% времени и уже давно ушёл помогать в бэкенд. Многие мои коллеги-фронты находятся в похожей ситуации. В моём случае главной проблемой является специфика текущего проекта-долгостроя. Архитектура уже давно устоялась и прошла проверку временем ещё до резкого бума LLM. Но шума вокруг «затухания» фронтенда в том виде, в котором мы его знали, слишком много, и хочется поднять эту тему. Читать далее",
+        "date": "Mon, 14 Dec 2026 19:02:31 GMT",
+        "url": "https://habr.com/ru/articles/1120068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120068",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Спортивный челлендж: заплыв вокруг замка Иф",
+        "summary": "Всем привет! Меня зовут Женя Судариков, я директор лаборатории данных в IT-компании «Синимекс» . Некоторые из вас уже читали мою историю о том, как я проплыл 6,5 км через Босфор . Тогда я рассказывал, каково это — пересечь пролив вплавь, побороть течение и заодно немного проверить себя на прочность. Казалось бы, после такого можно сделать паузу, но наша следующая цель была уже определена: Le Défi de Monte-Cristo в Марселе — 5 километров в открытой воде со стартом у знаменитого замка Иф. Мы ждали этой возможности проверить, на что способны наши руки, ноги и сила воли. Все шло по плану, пока в дело не вмешалась погода, и наше французское приклю",
+        "date": "Mon, 14 Dec 2026 16:42:59 GMT",
+        "url": "https://habr.com/ru/companies/cinimex/articles/1119934/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119934",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Скиллы для локальных LLM: не более 100 слов на навык",
+        "summary": "С выходом Qwen 4 35B A3B все ринулись запускать ИИ-агентов для кодинга на своих ноутбуках, игровых компьютерах, калькуляторах и даже утюгах. Я не стал исключением: мне тоже захотелось адаптировать топовые навыки для программирования под локальные LLM. Я выбрал главный критерий — не более 100 слов на один навык. К моему удивлению, это сработало: локальная модель понимает такие инструкции с полуслова, и ей не нужны мегадлинные тексты. Давайте разберём пять самых популярных навыков по числу установок. На данный момент на skills.sh такая статистика: Читать далее",
+        "date": "Mon, 14 Dec 2026 16:18:42 GMT",
+        "url": "https://habr.com/ru/articles/1120014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120014",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "Raspberry Pi Imager 2.1 больше не требует запускать интерфейс с правами администратора",
+        "summary": "Команда Raspberry Pi готовит обновление утилиты Imager для записи образов операционной системы на карты памяти и другие накопители. Главное изменение в версии 2.1 — разделение прав между интерфейсом и модулем записи. Читать далее",
+        "date": "Mon, 14 Dec 2026 16:10:31 GMT",
+        "url": "https://habr.com/ru/articles/1120012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120012",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+        "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+        "date": "Mon, 14 Dec 2026 19:47:27 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+        "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
+        "date": "Mon, 14 Dec 2026 19:42:07 +0000",
+        "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+        "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+        "date": "Mon, 14 Dec 2026 17:55:56 +0000",
+        "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The free Gemini Agent begins rolling out in Gemini app today",
+        "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+        "date": "Mon, 14 Dec 2026 17:00:04 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+        "summary": "\"We look forward to working with NASA.\"",
+        "date": "Mon, 14 Dec 2026 14:59:03 +0000",
+        "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 11 Dec 2026 17:00:02 +0000",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Generative AI",
+        "date": "Thu, 03 Dec 2026 17:11:00 +0000",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+        "summary": "The study guides and glossaries that were most popular in 2026",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+        "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+        "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+        "date": "Tue, 08 Dec 2026 06:58:29 +0000",
+        "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Design Systems 101",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Research Cheat Sheet",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+        "date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 37
+      }
+    ],
+    "analysis": "**Основа и ограничения.** Сведения ниже — утверждения из RSS, а не независимо проверенные факты. Проверенная исследовательская база не подключена; ссылок W:ID/T:ID нет. Фоновое знание: автономным системам обычно мешают ошибки, доступы, ответственность и интеграция в рабочие процессы; автоматизация задач сама по себе не доказывает исчезновения профессий. Выводы на 3–5 лет опираются прежде всего на эти отраслевые закономерности, новости лишь уточняют направление.\n\n### Значимые сигналы\n\n1. **Интерфейс движется от чата к выполнению действий.** OpenAI представила управление компьютером голосом [3, 8], Google — агента в непрерывном диалоге на разных платформах [12, 29]. Это может перенести часть взаимодействия с переходов по приложениям на постановку задач. **Контрсигналы:** Apple продолжает расширять Siri, но откладывает отдельные функции [4, 9]; обещания скорости не подтверждают надёжность в обычной работе. **Горизонт:** ближайший год — рост числа агентных функций; 3–5 лет — вероятно, гибридный интерфейс с делегированием и подтверждением важных действий, а не полный отказ от экранов. Уверенность: средняя / низкая.\n\n2. **Беспилотные грузоперевозки переходят к ограниченному коммерческому применению.** Два издания сообщают об одинаковом событии: ежедневных рейсах Kodiak для IKEA в Техасе без водителя-оператора [1, 6]. Механизм — потенциальное снижение затрат и изменение спроса на труд в конкретных маршрутах; результат зависит от безопасности, экономики эксплуатации, инфраструктуры и правил. **Контрсигнал:** один маршрут и один клиент не показывают масштабируемости. **Горизонт:** год — расширение проверок и ограниченных зон применения; 3–5 лет — вероятнее рост отдельных маршрутов, чем быстрое вытеснение водителей. Уверенность: низкая.\n\n3. **Капитал и инфраструктура остаются частью экономики ИИ.** RSS сообщает о крупном раунде Perplexity с фокусом на корпоративный рынок [2] и финансировании ClickHouse [5]. Это сигнал инвесторского интереса к корпоративным ИИ-сервисам и их инфраструктуре, но не доказательство прибыльности или массового спроса. **Контрсигнал:** сообщение об очередном сбое Azure указывает на цену надёжности и восстановления [26]. **Горизонт:** год — конкуренция за корпоративные внедрения; 3–5 лет — стоимость вычислений, интеграции и бесперебойности будет ограничивать снижение стоимости ПО. Уверенность: средняя / низкая.\n\n4. **Изменение труда видно в отдельных практиках, но не в масштабе рынка.** MIT Technology Review описывает создание платных ИИ-клонов врачей для исследований фармрынка [16–18]; автор Habr сообщает о смещении собственных задач фронтенд-разработчика [22]. Возможный механизм — автоматизация отдельных интервью и перераспределение инженерных задач. **Контрсигнал:** это публикации и частный опыт, не данные о занятости или производительности. **Горизонт:** год — перестройка задач и требований к навыкам вероятнее исчезновения целых ролей. Уверенность: низкая.\n\n5. **Регулирование может менять видимость и издержки онлайн-торговли.** The Verge пишет о планируемом требовании FCC к маркировке товаров на площадках [7]. Если описание верно, маркировка повысит требования к проверке продавцов и товаров. Это сигнал о США, не о глобальном правиле; фактическое исполнение и эффект не установлены. Для России данных по аналогичным изменениям в подборке нет.\n\n**Россия.** Есть отдельные материалы об использовании локальных LLM и инструментах разработчика [21, 24], но они не позволяют судить о масштабе внедрения, экономике или занятости. Недостаток данных существенный.\n\n**Сравнение с прошлым прогнозом.** Вектор сохраняется: автоматизация расширяется, а доверие и надёжность ограничивают автономность. Новые сообщения делают переход к интерфейсам-действиям и коммерческим транспортным сценариям заметнее, но массовое делегирование не доказывают. Для 3–5 лет оснований менять базовый сценарий нет."
+  },
+  {
     "date": "2026-12-13",
     "forecast": "**Главный вектор:** ИИ расширяет автоматизацию, но безопасность, проверка результата и контроль данных по-прежнему ограничивают доверие и автономность продуктов.\n\n**С прошлого выпуска:** Новые сигналы усиливают тему безопасности, но не подтверждают массового перехода к делегированию задач ИИ [1, 5, 15, 30].\n\n- **Неделя —** Вероятны точечные улучшения предупреждений о мошенничестве и защитных сценариев: локальное обнаружение угроз позволяет вмешиваться до действия пользователя; уверенность **средняя** [15].\n- **Месяц —** В продуктах с чувствительными данными вероятнее станут заметнее условия использования и настройки согласия: спор о правах на пользовательское видео показывает репутационную цену непрозрачности; уверенность **средняя** [30].\n- **Год —** Команды будут чаще сочетать генерацию ИИ с проверкой и доработкой: ускорение создания не снимает вопросов качества и компетентности пользователей; уверенность **средняя** [16, 21, 33].\n- **3 года —** Базовый сценарий: ПО станет дешевле создавать, но проверка и интеграция останутся узкими местами; пересмотреть его стоит при убедительных данных о стабильном внедрении ИИ без дополнительных проверок. Уверенность **низкая**. Исследовательских ссылок W:ID/T:ID в предоставленной базе нет.\n- **5 лет —** Базовый сценарий: в высокорисковых сценариях сохранятся ограничения доступа и подтверждение действий человеком; пересмотр — если ИИ-агенты покажут надёжную работу в реальных условиях. Уверенность **низкая** [5, 10]. Ссылок W:ID/T:ID в базе нет.\n\n**Россия:** Данных недостаточно, чтобы судить о распространённости ИИ-разработки или её эффекте на рынок; отдельные публикации этого не устанавливают [21, 22].\n\n**Растёт в ценности:** проектирование согласий, проверок и безопасных сценариев. **Снижается:** ценность генерации без контроля качества. **Освоить:** спроектировать подтверждение перед действием ИИ и проверить прототип на пяти пользователях.",
     "model": "gpt-6-luna",
