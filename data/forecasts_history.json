@@ -1,5 +1,310 @@
 [
   {
+    "date": "2026-12-22",
+    "forecast": "**Главный вектор:** В продуктах с ИИ заметнее становятся границы доступа и ответственность за действия модели.\n\n**С прошлого выпуска:** Вектор сохранился; появились сигналы о взаимодействии агентов и усилении ограничений для моделей и чипов [8–10].\n\n- **Неделя —** В ИИ-продуктах для кибербезопасности будут заметнее разграничение прав и проверки действий: модели для защитников соседствуют с ограничениями на использование [1, 3, 10]. **Уверенность: средняя.**\n- **Месяц —** Интерфейсы совместных агентов, вероятно, покажут, кто передал данные и одобрил действие: координация между агентами делает полномочия и аудит существенными [8, 24]. **Уверенность: средняя-низкая.**\n- **Год —** Проверка результатов ИИ станет практической частью UX-компетенций: частое применение инструментов само по себе не гарантирует навыка [36]. **Уверенность: средняя.**\n- **3 года —** Базовый сценарий: доступ к вычислениям будет ограничивать темп внедрения в части продуктов из-за экспортных ограничений и энергозатрат; пересмотр — при признаках снятия этих ограничений [9, 14, 18, 20]. **Уверенность: низкая.**\n- **5 лет —** Базовый сценарий: автоматизация изменит состав отдельных рабочих задач, но не доказывает исчезновение профессий; пересмотр — при данных о масштабном замещении труда [30]. **Уверенность: низкая.** W/T-база не подключена: это сценарная экстраполяция по новостям.\n\n**Россия:** Публикации об отдельных ИИ-инструментах не показывают масштаб внедрения; данных о локальном регулировании и доступе к вычислениям недостаточно [22–24].\n\n**Растёт в ценности:** контроль действий и проверка результатов. **Снижается:** генерация без проверки. **Освоить:** добавьте к прототипу журнал действий агента и подтверждение перед необратимыми операциями.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "date": "Mon, 21 Dec 2026 21:55:48 +0000",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+        "date": "Mon, 21 Dec 2026 21:41:00 +0000",
+        "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "date": "Mon, 21 Dec 2026 21:35:40 +0000",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+        "date": "Mon, 21 Dec 2026 21:31:09 +0000",
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "date": "Mon, 21 Dec 2026 20:14:47 +0000",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "The Arc browser is dead. It’s also everywhere",
+        "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+        "date": "2026-12-22T08:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "The smart home in 2026 was all talk",
+        "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]",
+        "date": "2026-12-22T07:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Meta Muses can now talk to each other",
+        "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+        "date": "2026-12-22T05:41:22-05:00",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+        "date": "2026-12-21T18:05:26-05:00",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+        "date": "2026-12-21T14:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+        "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+        "date": "Tue, 22 Dec 2026 11:30:00 +0000",
+        "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+        "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+        "date": "Tue, 22 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+        "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+        "date": "Tue, 22 Dec 2026 10:45:00 +0000",
+        "url": "https://www.wired.com/review/amflow-tl-carbon/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+        "date": "Mon, 21 Dec 2026 21:52:38 +0000",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+        "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+        "date": "Mon, 21 Dec 2026 18:11:26 +0000",
+        "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI in science: 5 existential questions, answered",
+        "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+        "date": "Tue, 22 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+        "date": "Mon, 21 Dec 2026 19:26:41 +0000",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+        "date": "Mon, 21 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why people aren’t always on board with longevity research",
+        "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+        "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The shocking methane math of the data center boom",
+        "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+        "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Flock удалит использованные полицией до 2025 года записи",
+        "summary": "Компания Flock объявила , что 1 января 2027 года безвозвратно удалит записи, сделанные до 2025 года. В них зафиксировано, для каких целей правоохранительные органы использовали камеры для автоматического распознавания номерных знаков. Читать далее",
+        "date": "Tue, 22 Dec 2026 13:17:19 GMT",
+        "url": "https://habr.com/ru/articles/1123642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123642",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Устал повторять определения к собеседованиям и написал свой AI-помощник",
+        "summary": "Собирался посмотреть, как сейчас проходят технические собеседования, но не захотел снова учить формулировки ради формулировок. Рассказываю, как устроил в Quiet Helper единый диалог, историю и тестирование контекста между разными провайдерами Читать далее",
+        "date": "Tue, 22 Dec 2026 13:11:51 GMT",
+        "url": "https://habr.com/ru/articles/1123644/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123644",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Как я в одиночку разработал PoE2 Lens с помощью Kimi, Claude и Codex и собрал приложение раз пятьдесят",
+        "summary": "У меня в какой-то момент было открыто три окна Codex. В одном собирали приложение под Windows, во втором занимались сайтом, в третьем монтировали ролик. А я пытался разобраться, какую из лежащих у меня на диске сборок я сейчас вообще проверяю. Начиналось всё гораздо скромнее. Я играю в Path of Exile 2 и хотел навести мышку на шмотку, нажать Alt+D и быстро понять, есть смысл тащить её в тайник или можно спокойно идти дальше. В итоге я сделал PoE2 Lens. Это оверлей, который открывается поверх игры и помогает найти похожие предметы на торговой площадке. Делал я его один. Код писали в том числе нейросети, причём за время разработки я успел порабо",
+        "date": "Tue, 22 Dec 2026 13:05:51 GMT",
+        "url": "https://habr.com/ru/articles/1123636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123636",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании?",
+        "summary": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании? Стартап White Circle привлёк $60 млн при оценке в $500 млн . White Circle в 2025 году основали Денис Шилов, выпускник ВШЭ, ранее сотрудничавший с Anthropic в качестве независимого исследователя безопасности ИИ, и Елена Юмагулова, выпускница ИТМО и бывший старший продуктовый дизайнер Яндекса. 🔍 Платформа контролирует действия корпоративных ИИ-агентов, отслеживает запросы и ответы моделей, а также может блокировать операции, например платежи без согласования с сотрудником. На мой взгляд, интереснее всего здесь сама проблема, за решение которой компании готовы пла",
+        "date": "Tue, 22 Dec 2026 12:47:05 GMT",
+        "url": "https://habr.com/ru/articles/1123624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123624",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "Сказка о том, как архитектор границы ответственности искал (со счастливым концом)",
+        "summary": "Однажды в королевстве информационных технологий работал молодой, очень амбициозный и важный архитектор. Он был умным, внимательным, уважал и соблюдал архитектурные паттерны, строго следил за тем, чтобы не реализовывать антипаттерны. Нефункциональные требования для него были главными, и он очень хотел делать все свои проекты правильно и красиво. Но у него была одна беда: стоило попросить задачу, как бизнес заказчик – очень приятный, технически подкованный, грамотный и уверенный в себе человек – выдавал ему готовое решение на руки... О рабочем конфликте и его разрешении дальше в сказке! Читать далее",
+        "date": "Tue, 22 Dec 2026 12:39:07 GMT",
+        "url": "https://habr.com/ru/companies/t2/articles/1123620/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123620",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+        "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+        "date": "Tue, 22 Dec 2026 03:49:39 +0000",
+        "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+        "date": "Mon, 21 Dec 2026 22:11:56 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+        "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+        "date": "Mon, 21 Dec 2026 21:31:05 +0000",
+        "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "When AI can outthink us, what still makes humans special?",
+        "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+        "date": "Mon, 21 Dec 2026 21:08:03 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Robots build solar farms as US solar power growth faces labor shortage",
+        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+        "date": "Mon, 21 Dec 2026 20:29:59 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 18 Dec 2026 16:53:57 +0000",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Building planetary resilience against disease outbreaks",
+        "summary": "Earth AI",
+        "date": "Wed, 16 Dec 2026 21:50:44 +0000",
+        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "id": 32
+      },
+      {
+        "source": "Google Research",
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 11 Dec 2026 17:00:02 +0000",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Articles of 2026",
+        "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+        "date": "Fri, 18 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+        "summary": "The study guides and glossaries that were most popular in 2026",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 35
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+        "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+        "date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 36
+      }
+    ],
+    "analysis": "**Оценка данных.** Ни один RSS-пункт здесь не проверен независимо; ниже факты — это то, что сообщают источники, а не подтверждение событий. Исследовательская база не подключена, ссылок W:/T: нет. Дубли о чипах [9, 14] и энергоснабжении ЦОД [18, 20] объединены; обзоры отдельных устройств исключены.\n\n**Шесть измерений.** Экономика: заметны потенциальное удешевление разработки и цена инфраструктуры, но данные о масштабе слабые. Труд: есть сигналы дополнения людей ИИ и роботами, не доказательство исчезновения профессий. Интерфейсы: агентам нужны разрешения и надёжное выполнение; привычка делегировать не подтверждена. Инфраструктура: энергия и доступ к передовым чипам могут ограничивать внедрение. Регулирование: киберриски и экспортный контроль усиливают ограничения. Россия: несколько разрозненных публикаций, данных о масштабе внедрения и локальном регулировании недостаточно.\n\n### Значимые сигналы\n\n1. **Кибербезопасность становится условием доступа к моделям.** RSS сообщает о критике лабораторий со стороны главы Microsoft, выпуске OpenAI модели для защитников и ограничениях Anthropic на помощь в ИИ-исследованиях [1, 3, 10]. **Механизм:** двойное назначение моделей подталкивает к разграничению прав и контролю использования. **Контрсигнал:** защитные инструменты тоже расширяют практический доступ к возможностям. **Горизонт:** недели–год — больше акцента на проверках и разрешениях; конкретный эффект не установлен.\n\n2. **Для агентов важны контроль действий и границы полномочий.** По RSS, Meta связала агентов для совместных задач [8], а публикация на Habr описывает сервис контроля корпоративных агентов, включая блокировку платежей [24]. **Механизм:** передача действий между агентами и доступ к деньгам требуют аудита, подтверждений и возможности остановки. **Контрсигнал:** демонстрация функции или стартапа не доказывает массовый спрос и надёжность. **Горизонт:** месяц–год — дизайн таких систем, вероятно, будет уделять больше внимания разрешениям; уверенность средняя-низкая. Это поддерживает прошлый прогноз, но не доказывает массовый переход к делегированию.\n\n3. **Чипы и энергоснабжение — потенциальные ограничители масштабирования.** RSS сообщает о законопроектах США по экспорту чипов [9, 14] и о ставке части ЦОД на газовые генераторы с риском выбросов метана [18, 20]. **Механизм:** геополитические ограничения и энергетические издержки способны удорожать и замедлять расширение мощностей. **Контрсигнал:** публикации не показывают, насколько это ограничит суммарное предложение вычислений. **Горизонт:** 3–5 лет — инфраструктура и доступ могут влиять на темп внедрения; уверенность низкая. Вектор прежнего прогноза об ограничениях энергии сохраняется.\n\n4. **Индивидуальная разработка с ИИ и автоматизация физического труда — пока слабые сигналы.** Habr описывает создание приложения одним автором с несколькими ИИ-инструментами [23]; Ars — роботов для монтажа солнечных панелей в паре с человеком [30]. **Механизм:** инструменты могут повышать производительность отдельных работников, меняя состав задач. **Контрсигнал:** единичные примеры не измеряют экономию, качество или влияние на занятость. **Горизонт:** год–3 года — вероятнее перераспределение задач, чем исчезновение профессий; низкая уверенность.\n\n**Россия.** [23, 24] дают лишь отдельные примеры и не позволяют судить о распространённости. Нужны данные о внедрении, доступе к вычислениям и регулировании.\n\n**Сверка с прошлым прогнозом.** Вектор «действия ИИ зависят от безопасности, разрешений и доверия» сохраняется. Новые сообщения усиливают тему контроля; не подтверждают массовое использование агентов. Долгосрочная гипотеза о снижении стоимости ПО остаётся открытой: достоверных измерений в этой подборке нет."
+  },
+  {
     "date": "2026-12-21",
     "forecast": "**Главный вектор:** Переход от ответов ИИ к действиям продолжается, но его темп зависит от разрешённого доступа, безопасности и доверия.\n\n**С прошлого выпуска:** Вектор прежний; новые сигналы конкретизируют ограничения: доступ агента к торговой платформе [6] и ошибки в настройке моделей и потоков данных [8, 25].\n\n- **Неделя —** В проверках агентных прототипов усилится внимание к разрешениям и изоляции данных: сбой может раскрыть чужие чаты или дать модели неверную цель. **Уверенность: средняя** [8, 25].\n- **Месяц —** В покупательских сценариях главным предметом дизайна останется не рекомендация, а разрешение на действие: интеграция Instinct с каталогом Amazon показывает, что агенту нужен одобренный доступ. Массовый спрос этим не подтверждён. **Уверенность: низкая** [6].\n- **Год —** ИИ-компетенции и аудит результатов станут заметной частью UX-процессов: сами инструменты не гарантируют качественного применения. **Уверенность: средняя** [23, 36].\n- **3 года —** Базовый сценарий: энергия и согласие местных сообществ будут ограничивать расширение части ИИ-инфраструктуры; пересмотр — при признаках доступного снабжения и меньшего сопротивления. **Уверенность: низкая** [13, 16, 18, 26].\n- **5 лет —** Базовый сценарий: создавать ПО станет дешевле, а преимущество сместится к интеграции, доступу и доверию; пересмотр — если агенты не получат устойчивого доступа к платформам. **Уверенность: низкая** [6]. W/T-база не подключена: долгосрочный прогноз — сценарная экстраполяция.\n\n**Россия:** Есть отдельные сигналы об ИИ-аудите кода и рабочих сценариях, но данных о распространённости и эффекте недостаточно [22, 23].\n\n**Растёт в ценности:** контроль, изоляция данных и восстановление после ошибок. **Снижается:** генерация без проверки. **Освоить:** добавьте в прототип подтверждение перед необратимым действием и протестируйте отмену.",
     "model": "gpt-6-luna",
