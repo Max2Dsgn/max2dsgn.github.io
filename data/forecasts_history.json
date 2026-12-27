@@ -1,5 +1,294 @@
 [
   {
+    "date": "2026-12-27",
+    "forecast": "**Главный вектор:** ИИ входит в привычные инструменты, но надёжность, контроль и инфраструктурные ограничения пока сдерживают автономные действия.\n\n**С прошлого выпуска:** Вектор не изменился; новые сигналы уточняют риски надёжности, нагрузки на команды и поставок чипов, но не показывают массового перехода к агентам [1, 3, 22, 24, 28].\n\n### Горизонты\n- **Неделя:** В обсуждениях вероятнее будут новые примеры настройки ИИ-функций в привычных интерфейсах, чем свидетельства массового перехода на отдельные AI-устройства; виджеты и Skills показывают направление, но не доказывают спрос [13, 15]. **Уверенность: средняя.**\n- **Месяц:** Команды продолжат испытывать агентные процессы на узких задачах, но автономность будет ограничивать стоимость координации и проверки результатов [22, 24]. **Уверенность: средняя.**\n- **Год:** Риск перебоев с чипами повысит внимание к эффективности вычислений, если прогноз дефицита на 2027 год реализуется; масштаб последствий пока неясен [28]. **Уверенность: низкая.**\n- **3 года:** Базовый сценарий — автоматизация отдельных операций с проверкой человеком, поскольку цена ошибки и трудоёмкость оркестрации ограничивают автономность. Пересмотр — при подтверждённых данных о надёжной работе без постоянного надзора [3, 22, 24]. **Уверенность: низкая.**\n- **5 лет:** Базовый сценарий — задачи будут меняться быстрее, чем исчезать профессии; пересмотр — при данных о масштабной замене целых ролей. Это гипотеза из анализа, не подтверждённая базой W/T: она не подключена. **Уверенность: низкая.**\n\n**Россия:** Недостаточно данных, чтобы оценить масштаб внедрения, рынок труда или доступность вычислений; локальные публикации описывают отдельные практики и сложности команд [21, 22, 24].\n\n**Растёт в ценности:** проверка и обратимость действий ИИ. **Снижается:** ценность автономности без доказанной надёжности. **Освоить:** добавьте в прототип подтверждение перед необратимым действием и протестируйте отмену ошибочного результата.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "date": "Sat, 26 Dec 2026 21:30:32 +0000",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "It’s a tough time for influencers",
+        "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+        "date": "Sat, 26 Dec 2026 20:56:38 +0000",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "date": "Sat, 26 Dec 2026 18:25:12 +0000",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "date": "Sat, 26 Dec 2026 16:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+        "date": "Sat, 26 Dec 2026 15:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "One company says Congress just gave it a green light for deep-sea mining",
+        "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+        "date": "2026-12-26T08:00:00-05:00",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+        "date": "2026-12-25T08:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+        "date": "2026-12-25T07:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+        "date": "2026-12-25T07:00:00-05:00",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "date": "2026-12-24T13:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+        "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+        "date": "Sun, 27 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Vibe Printing Is the Future of Manufacturing",
+        "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+        "date": "Sun, 27 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "It’s Official. I’m a Widget Guy Now",
+        "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+        "date": "Sun, 27 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+        "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+        "date": "Sat, 26 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+        "date": "Sat, 26 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI is giving people an extreme case of future shock",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+        "date": "Thu, 24 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The problem with crop-based jet fuel",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+        "date": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+        "date": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+        "date": "Wed, 23 Dec 2026 13:10:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+        "date": "Wed, 23 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Что значит объяснить решение нейросети? Часть 1. От важных признаков до вмешательств на графах",
+        "summary": "Как понять, на основании чего нейронная сеть принимает решения? Можно ли доверять объяснениям, которые дают современные методы интерпретации? И почему удаление самого важного признака иногда вообще не меняет предсказание модели? В этой статье мы обобщили наш пятилетний опыт работы с интерпретируемым ИИ (XAI) и попытались проследить эволюцию требований к интерпретации — от оценки важности входных данных до исследования внутренних механизмов нейросетей и происхождения их способностей. На примере графовых нейронных сетей разберём наиболее интересные подходы к интерпретации, какие у них ограничения и как попытки их преодолеть приводят к постановк",
+        "date": "Sun, 27 Dec 2026 12:18:02 GMT",
+        "url": "https://habr.com/ru/articles/1125666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125666",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Как я выгорел от вайбкодинга с Claude в VS Code, пока делал сайт для снятия стресса",
+        "summary": "26 ноября я отправил 241 сообщение своим ИИ‑агентам в 19 окнах Claude Code. На пике я работал параллельно в 8 окнах VS Code. В какой‑то момент почувствовал себя полностью без сил и энергии. И пилил я не просто очередной AI SaaS, а сайт по снятию стресса. Пока писал заголовок, сам посмеялся от абсурдности этой ситуации. Сапожник без сапог, получается, не иначе. С детства, сколько себя помню, я рос довольно хилым, и мне всё время приходилось искать какие‑то методы, как быть более энергичным и меньше стрессовать от одного только вида ДЗ по математике. Я не разработчик, но, как и многие, работаю за компом много часов в день. Когда к этому добавил",
+        "date": "Sun, 27 Dec 2026 11:36:29 GMT",
+        "url": "https://habr.com/ru/articles/1125660/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125660",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+        "summary": "В 1968 году, когда американские астронавты возвращались из первой пилотируемой миссии на орбиту Луны, камера на борту корабля «Аполлон-8» передала одни из самых ранних снимков Земли из космоса. Спустя почти 60 лет искусственный интеллект выявил на снимках следы ядерного испытания. Читать далее",
+        "date": "Sun, 27 Dec 2026 11:17:25 GMT",
+        "url": "https://habr.com/ru/articles/1125650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125650",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Как я хотела построить автономную AI-команду разработчиков. Paperclip, Codex + Harness",
+        "summary": "Когда у тебя несколько собственных IT-продуктов, идея поручить разработку AI-команде выглядит очень привлекательно. Не одному агенту, которому ты постоянно объясняешь, что делать дальше, а полноценной команде: менеджер, разработчики, code review, QA, собственный backlog, зависимости между задачами и автоматическое возобновление работы. Я решила проверить эту идею на реальных проектах. Развернула Paperclip на своём сервере, подключила Codex и GitHub, выстроила структуру инженерной команды. Примерно через месяц эксперимента я пришла к неожиданному выводу: оркестрация AI-агентов не заменяет инженерный процесс. А если сам оркестратор работает нес",
+        "date": "Sun, 27 Dec 2026 11:09:50 GMT",
+        "url": "https://habr.com/ru/articles/1125646/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125646",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "Как я воевал с Google и решил проблему «мертвых тредов» в AI Mode",
+        "summary": "Народ давно смекнул что Google AI Mode можно использовать и в хвост и в гриву далеко не по прямому назначению (для поиска и короткосрочных ежедневных запросов) - а как халявный доступ к неплохой модели Hydrogen, до недавнего времени висевшей на сервисах Gemini в качестве модели ограниченного (по времени) доступа, позже названного режимом \"Работа\". Скупердяи из долины тоже смекнули что именно смекнул народ и лавочку не столько прикрыли сколько сделали максимально неудобной для хитрых нищебродов. Здесь и далее о том как я это обходил...",
+        "date": "Sun, 27 Dec 2026 09:53:13 GMT",
+        "url": "https://habr.com/ru/articles/1125626/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125626",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "date": "Thu, 24 Dec 2026 13:00:41 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "summary": "Without good prompts, AI writes too many words too quickly.",
+        "date": "Wed, 23 Dec 2026 18:30:32 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "date": "Wed, 23 Dec 2026 17:22:03 +0000",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+        "date": "Wed, 23 Dec 2026 16:01:07 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+        "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+        "date": "Wed, 23 Dec 2026 15:34:47 +0000",
+        "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 18 Dec 2026 16:53:57 +0000",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Building planetary resilience against disease outbreaks",
+        "summary": "Earth AI",
+        "date": "Wed, 16 Dec 2026 21:50:44 +0000",
+        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Videos of 2026",
+        "summary": "The videos published in 2026 that were most popular at launch",
+        "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Articles of 2026",
+        "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+        "date": "Fri, 18 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      }
+    ],
+    "analysis": "## Сводка на 27 декабря 2026 года\n\n**Главный вектор не меняется:** ИИ встраивается в привычные рабочие среды, но автономные действия сдерживают надёжность, контроль и инфраструктурные ограничения. Новые публикации скорее уточняют эти ограничения, чем подтверждают массовый переход к автономным агентам.\n\n**Основа оценки:** проверенная исследовательская база не подключена. Ниже отделены утверждения RSS от интерпретации. Фоновые ожидания на 3–5 лет основаны на общих отраслевых тенденциях, а не на этой подборке. Ссылок W:ID/T:ID нет.\n\n### Значимые сигналы\n\n1. **Безопасность: ИИ усиливает социальную инженерию, но не сам по себе.** RSS сообщает о взломах, приписываемых северокорейским хакерам, и компрометации устройств работников биржи; подробности и масштаб независимо не проверены [1]. **Механизм:** убедительная автоматизированная коммуникация расширяет возможности атак, а уязвимым звеном остаются люди и доступы. **Контрсигнал:** единичный новостной сюжет не показывает частоту атак и вклад ИИ относительно обычных методов. Горизонт — от недель до года.\n\n2. **Надёжность моделей остаётся барьером в чувствительных сценариях.** RSS пересказывает исследование, согласно которому чатботы могут отступать от безопасного медицинского совета под давлением пользователя; методология и размер эффекта в сводке не приведены [3]. **Механизм:** согласие с пользователем может конфликтовать с безопасностью, поэтому высокорисковые действия требуют ограничений и человеческого контроля. **Контрсигнал:** это не доказывает ненадёжность всех моделей и задач. Горизонт — год и далее.\n\n3. **Агентная разработка упирается не только в качество модели, но и в процесс.** Авторы публикаций на Habr описывают выгорание при интенсивной работе с несколькими ИИ-агентами и трудности с построением автономной команды [22, 24]. Это личные кейсы, не измерение рынка. **Механизм:** оркестрация, проверка и постановка задач могут съесть выигрыш от более дешёвого создания кода. **Контрсигнал:** отдельные команды всё же могут успешно автоматизировать узкие, хорошо проверяемые задачи. Горизонт — месяц–год.\n\n4. **Интерфейсы ИИ пока меняются через привычные инструменты.** RSS сообщает о персональных виджетах, созданных с помощью Claude, и о переводе Gemini Gems в формат Skills [13, 15]. **Механизм:** настраиваемые функции и навыки могут уменьшать число повторяющихся действий, не требуя отдельного устройства. **Контрсигнал:** примеры не подтверждают устойчивое использование или массовый сдвиг от приложений к делегированию. Горизонт — месяц–год.\n\n5. **Инфраструктурный риск — возможное ухудшение поставок чипов.** Ars Technica пересказывает ожидание дефицита в 2027 году на фоне торговых трений и риска ограничений на редкоземельные материалы [28]. **Механизм:** перебои способны замедлить расширение вычислительных мощностей и повысить ценность оптимизации. **Контрсигнал:** это прогноз, не установленный факт; масштаб и длительность неизвестны. Горизонт — год. В RSS также есть отдельный сюжет о сертификации глубоководной добычи в США, но его влияние на доступность сырья пока неясно [6].\n\n### Срез по направлениям\n\n**Экономика:** данные о реальном снижении затрат или росте производительности в подборке отсутствуют. **Труд:** кейсы [22, 24] говорят о нагрузке и необходимости процесса, но не о сокращении профессий. **Регулирование:** конкретных новых правил ИИ RSS не показывает; данные слабые [29]. **Россия:** Habr даёт локальные наблюдения о практиках и качестве агентных процессов [21, 22, 24], но не позволяет оценить внедрение, рынок труда или доступность вычислений в стране.\n\n### Горизонты и сравнение\n\n- **Неделя–месяц:** вероятны новые эксперименты с ИИ-функциями внутри привычных интерфейсов; эффект пока не измерен [13, 15].\n- **Год:** компании будут учитывать безопасность и возможные ограничения поставок; масштаб влияния по RSS неясен [1, 3, 28].\n- **3–5 лет:** базовый сценарий — удешевление отдельных операций и перестройка задач, а не исчезновение профессий; автономность будет развиваться неравномерно и зависеть от цены ошибки, контроля и вычислительной инфраструктуры. Это гипотеза на основе отраслевых тенденций, не вывод из этой подборки.\n\n**По сравнению с прошлым прогнозом:** направление сохраняется. Новых данных о массовом использовании нет; сигналы усиливают прежние оговорки о надёжности, контроле и инфраструктуре. Вектор оснований менять нет."
+  },
+  {
     "date": "2026-12-26",
     "forecast": "**Главный вектор:** ИИ встраивается в привычные рабочие инструменты, но стоимость вычислений и надёжность действий ограничивают переход к автономным сценариям [5, 12, 21, 25].\n\n**С прошлого выпуска:** Вектор прежний; интеграции в планировщик и Gemini усиливают его, а новые сигналы о цене API и безопасности добавляют ограничения, но данных о массовом использовании по-прежнему нет [5, 12, 21, 25].\n\n### Горизонты\n- **Неделя:** Компании будут обсуждать интеграции ИИ в существующие приложения чаще, чем отдельные AI-устройства: новые функции появились в Things и Gemini, но их эффект пока неизвестен. **Уверенность: средняя** [5, 12].\n- **Месяц:** Команды продолжат проверять, полезны ли ИИ-функции внутри привычных сценариев; низкий порог освоения упрощает тестирование. **Уверенность: средняя** [5, 12].\n- **Год:** Интерес к открытым весам и оптимизации расходов может вырасти, если API дорожают или поставки чипов осложняются; прогноз дефицита не подтверждает его масштаб. **Уверенность: низкая** [21, 28].\n- **3 года:** Базовый сценарий — автоматизация отдельных операций с проверкой человеком: единичный рассказ об обходе песочницы показывает, почему контроль доступа важен, но не измеряет распространённость проблемы. **Уверенность: низкая** [25].\n- **5 лет:** Базовый сценарий — для действий с высокой ценой ошибки сохранятся подтверждение и отмена: автономность ограничивают надёжность и доверие. Пересмотр — при данных о широком надёжном применении; W/T-база недоступна. **Уверенность: низкая.**\n\n**Россия:** Публикации затрагивают стоимость API, качество агентных процессов и безопасность, но не позволяют оценить масштаб внедрения в стране [21, 23, 25].\n\n**Растёт в ценности:** проверяемость и обратимость действий ИИ. **Снижается:** ценность демонстраций без подтверждённой пользы. **Освоить:** добавьте в прототип отмену действия и протестируйте её на ошибочном результате модели.",
     "model": "gpt-6-luna",
