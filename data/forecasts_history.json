@@ -1,5 +1,294 @@
 [
   {
+    "date": "2026-12-28",
+    "forecast": "**Главный вектор:** ИИ встраивается в рабочие сценарии, но доверие, проверка результата и безопасность ограничивают его самостоятельность.\n\n**С прошлого выпуска:** Направление не изменилось; новые материалы добавляют сигналы о киберрисках и сомнениях в авторстве, но не доказывают массового перехода к агентам [4][5][9].\n\n### Горизонты\n- **Неделя:** В обсуждении ИИ-функций заметнее станет вопрос защитных ограничений: риск для криптографии побуждает ограничивать возможности модели [4]. **Уверенность: средняя.**\n- **Месяц:** Команды будут пробовать подключать генерацию контента к агентным сценариям, но в узких задачах и с проверкой человеком: инструменты уже можно вызывать из чата [25]. **Уверенность: средняя.**\n- **Год:** В редакторских и издательских продуктах вероятнее появятся более заметные способы обозначать участие ИИ — на фоне споров об авторстве; если таких сигналов не станет больше, прогноз стоит пересмотреть [9]. **Уверенность: низкая.**\n- **3 года:** Базовый сценарий — автоматизация отдельных операций с сохранением человеческой проверки: стоимость передачи работы может снижаться, но данных о влиянии на занятость нет [22]. Пересмотр — при подтверждённых данных о надёжной работе без надзора. **Уверенность: низкая.**\n- **5 лет:** Базовый сценарий — изменится состав задач в командах, а не исчезнут целые профессии; пересмотр — при свидетельствах масштабного вытеснения ролей. Это гипотеза анализа, не вывод из базы W/T: она не подключена. **Уверенность: низкая.**\n\n**Россия:** Публикации показывают отдельные примеры стоимости ИИ-производства и внедрения в командах, но не масштаб рынка или доступность вычислений [21][22].\n\n**Растёт в ценности:** проверка и контроль действий ИИ. **Снижается:** ценность автономности без подтверждённой надёжности. **Освоить:** добавьте в прототип подтверждение перед необратимым действием и протестируйте отмену ошибки.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "date": "Mon, 28 Dec 2026 15:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Tired of doomscrolling? Try these apps instead",
+        "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+        "date": "Sun, 27 Dec 2026 22:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Elizabeth Holmes has a new legal team",
+        "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+        "date": "Sun, 27 Dec 2026 20:46:37 +0000",
+        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "date": "Sun, 27 Dec 2026 19:32:22 +0000",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "date": "Sun, 27 Dec 2026 17:00:00 +0000",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+        "date": "2026-12-28T10:13:10-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+        "date": "2026-12-28T09:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "I’m ready to hand my inbox over to AI",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "date": "2026-12-28T08:00:00-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "The year AI broke our faith in the written world",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+        "date": "2026-12-28T07:30:00-05:00",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+        "date": "2026-12-28T07:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "Math Drama Is Officially the Sexiest Drama",
+        "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+        "date": "Mon, 28 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "Carbon Removal’s New Hero? Big Oil",
+        "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+        "date": "Mon, 28 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+        "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+        "date": "Mon, 28 Dec 2026 10:30:00 +0000",
+        "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "The Most Dangerous People on the Internet in 2026",
+        "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+        "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+        "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+        "date": "Sun, 27 Dec 2026 11:00:00 +0000",
+        "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "This invisible light could make indoor air safer",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+        "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "What’s next in space for 2027",
+        "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+        "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI is giving people an extreme case of future shock",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+        "date": "Thu, 24 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "The problem with crop-based jet fuel",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+        "date": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+        "date": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
+        "summary": "Есть робот-пылесос Гена. Он нашёл под диваном носок и ищет ему пару. Есть кот Борис, и он что-то знает. Так выглядит сценарий мультфильма, который я собрал нейросетями: 36 секунд, девять планов, два героя, диалоги на русском. Вся серия вместе с героями, сторибордом и музыкой обошлась в 461 кредит, это 415–461 рубль. Дублей в ней ноль: все три сцены вошли с первого раза. Я обрадовался и даже успел написать про это бодрый гайд. А потом положил рядом лист персонажа и кадр из готовой серии. Заодно посчитал, во сколько это видео обходится в трёх российских агрегаторах. За три сцены в Sovetnik вышло 389–432 ₽, в Syntx было бы 498–739 ₽, в GPTunneL ",
+        "date": "Mon, 28 Dec 2026 14:38:00 GMT",
+        "url": "https://habr.com/ru/articles/1126256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126256",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Внедряем AI в команду: учим решать задачи, а не пользоваться нейросетями",
+        "summary": "Как внедрять AI в команду так, чтобы он не превратился в «демо для руководства»? Опыт AGIMA: почему воркшопы без реальных задач не работают, как месячный пилот Cursor на действующем проекте помог изменить восприятие технологии, почему автоматизация должна быть управляемой — и почему главный эффект AI не в скорости каждого сотрудника, а в снижении стоимости передачи работы между людьми. С чеклистом для старта и честным списком того, что не сработало. Читать далее",
+        "date": "Mon, 28 Dec 2026 14:23:26 GMT",
+        "url": "https://habr.com/ru/companies/agima/articles/1126250/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126250",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "От Docker до ИИ-агентов: какие навыки помогут сисадмину оставаться востребованным",
+        "summary": "Границы профессии системного администратора постепенно расширяются: привычные задачи всё чаще пересекаются с DevOps и автоматизацией на базе ИИ. Освоение смежных компетенций помогает укрепить свои позиции на рынке труда, оставаясь в профессии. Собрали подборку практических разборов, которые помогут определиться с направлением развития и разобраться в новых инструментах. Смотреть подборку",
+        "date": "Mon, 28 Dec 2026 14:06:19 GMT",
+        "url": "https://habr.com/ru/companies/otus/articles/1125024/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125024",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Классический ML — карта знаний в 2026г",
+        "summary": "Предположим, что вы захотите изучить, что такое (классический) Machine Learning (\"машинное обучение\"). \"Классический\" ML - так как не затрагивает тему глубокого обучения нейросетей (Deep Learning) - это надо осваивать отдельно, при этом желательно уже разбираться в классическом ML как в фундаменте, на котором все строится. С какими разделами знаний, темами, инструментами и понятиями вам придется столкнуться? Если интересно, я постараюсь в компактном виде ответить на этот вопрос по итогам моего личного обучения в 2026 (март–август — да, это заняло около 5 плотных месяцев, в том числе с выполнением 6 учебных проектов). Я заходил в эту тему с ну",
+        "date": "Mon, 28 Dec 2026 14:01:49 GMT",
+        "url": "https://habr.com/ru/articles/1126240/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126240",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "SYNTX.AI MCP: 32 видеомодели и 13 моделей картинок прямо из вашего агента",
+        "summary": "Агент верстает лендинг или пишет сценарий ролика, а за картинками и видео всё равно приходится идти в другой сервис. В декабре мы запустили MCP-сервер, через который Claude Code, Codex, Cursor, Claude и ChatGPT запускают генерации в SYNTX.AI прямо из чата. Читать далее",
+        "date": "Mon, 28 Dec 2026 13:46:51 GMT",
+        "url": "https://habr.com/ru/companies/syntx_ai/articles/1126210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126210",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "2026 was the year that AI changed security forever",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "date": "Mon, 28 Dec 2026 13:00:38 +0000",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "date": "Thu, 24 Dec 2026 13:00:41 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "summary": "Without good prompts, AI writes too many words too quickly.",
+        "date": "Wed, 23 Dec 2026 18:30:32 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "date": "Wed, 23 Dec 2026 17:22:03 +0000",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+        "date": "Wed, 23 Dec 2026 16:01:07 +0000",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "id": 30
+      },
+      {
+        "source": "Google Research",
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "summary": "Health & Bioscience",
+        "date": "Fri, 18 Dec 2026 16:53:57 +0000",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "id": 31
+      },
+      {
+        "source": "Google Research",
+        "title": "Building planetary resilience against disease outbreaks",
+        "summary": "Earth AI",
+        "date": "Wed, 16 Dec 2026 21:50:44 +0000",
+        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "id": 32
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Videos of 2026",
+        "summary": "The videos published in 2026 that were most popular at launch",
+        "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 33
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Articles of 2026",
+        "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+        "date": "Fri, 18 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 34
+      }
+    ],
+    "analysis": "**Итог:** общий вектор прошлого прогноза сохраняется: ИИ встраивается в знакомые инструменты, но автономность сдерживают проверка, доверие и инфраструктура. RSS добавляет примеры интерфейсов и рисков, но не доказывает массового перехода к агентам или системной перестройки рынка труда. Проверенной базы W/T нет; ссылки на неё не использую.\n\n### Сигналы\n\n1. **Экономика создания ПО и контента.** RSS описывает производство короткого мультфильма с ИИ и приводит цены российских агрегаторов [21]; автор материала о внедрении ИИ в команду называет снижением стоимости передачи работы эффект пилота [22]. **Механизм:** дешевле черновики и отдельные операции — потенциально ниже стоимость экспериментов. **Контрсигнал:** единичный пример не учитывает исправления, стабильность результата и полную стоимость процесса; [22] — кейс, а не независимая оценка. **Горизонт:** месяц–год, локально и по задачам.\n\n2. **Интерфейс смещается к поручению задач.** Автор колонки готов делегировать ИИ разбор почты [8]; поставщик заявляет о генерации изображений и видео из агентных инструментов через MCP [25]. **Механизм:** меньше переключений между сервисами, если поручение и результат доступны в привычном рабочем контексте. **Контрсигнал:** редакционная колонка и заявление поставщика не подтверждают устойчивый спрос; контроль результата остаётся необходим. **Горизонт:** месяц–год — испытания узких сценариев, не доказанный массовый переход.\n\n3. **Работа может перестраиваться вокруг передачи задач, а не исчезновения профессий.** Это прямо заявлено в кейсе внедрения на Habr [22]; подборка навыков системного администратора описывает сближение с DevOps и автоматизацией [23]. **Механизм:** меняются обязанности и требования к координации и проверке. **Контрсигнал:** публикации не дают данных о занятости, производительности или вытеснении работников. **Горизонт:** 3–5 лет — базовая гипотеза о перестройке задач; уверенность низкая.\n\n4. **Киберриски и ограничения ИИ становятся частью продукта и управления.** RSS сообщает о защитных ограничителях Gemini [4], инцидентах в Азии [5] и обзоре роли ИИ в кибербезопасности [26]. **Механизм:** риск злоупотребления повышает цену контроля доступа и проверок; меры безопасности могут одновременно ограничивать полезные возможности. **Контрсигнал:** это сообщения и обзор, а не достаточная статистика об изменении частоты атак или эффективности защит. **Горизонт:** неделя–год. Регуляторный фон неоднороден: [30] обсуждает слабую активность США, но не устанавливает её последствия.\n\n5. **Вычисления подвержены геополитическим ограничениям.** RSS сообщает о прогнозе дефицита чипов на 2027 год [29] и о законе экспортного контроля, который президент США не подписал, но допустил к вступлению в силу [6]. **Механизм:** ограничения поставок могут повышать цену и замедлять расширение вычислительных мощностей. **Контрсигнал:** прогноз дефицита не равен фактическому сбою поставок; эффект закона пока не показан. **Горизонт:** год, уверенность низкая.\n\n6. **Доверие к тексту под давлением.** Материал [9] описывает споры об авторстве и использовании ИИ в публикациях; судебный эпизод с советом точнее формулировать запросы [28] — слабый, отдельный сигнал. **Механизм:** сомнения в происхождении текста могут усиливать спрос на проверяемость и репутацию источника. **Контрсигнал:** RSS не показывает изменения поведения аудитории. **Горизонт:** год–3 года.\n\n### Срез по направлениям\n\nПо интерфейсам и труду сигналы есть, но они преимущественно качественные. По инфраструктуре и регулированию — заметны риски, но последствия не установлены. **Россия:** [21], [22], [25] дают отдельные локальные примеры и заявления; данных о масштабах внедрения, рынке труда, вычислительной доступности и регулировании недостаточно, чтобы уверенно выводить отдельную траекторию.\n\n### Горизонты и сравнение\n\n- **Неделя–месяц:** больше обсуждений делегирования и контроля в отдельных сценариях — без доказательств массового внедрения.\n- **Год:** внимание к киберзащите и доступности вычислений может усилиться, если риски и ограничения реализуются.\n- **3–5 лет:** вероятнее изменение состава задач, чем быстрое исчезновение профессий; надёжность, цена интеграции и доверие останутся ограничителями. Это прогноз из общей модели мира, не результат подключённого исследования.\n\n**С прошлого прогноза:** направление не меняю. Новые материалы уточняют сигналы об интерфейсах, киберрисках и поставках, но не дают основания пересмотреть базовый сценарий."
+  },
+  {
     "date": "2026-12-27",
     "forecast": "**Главный вектор:** ИИ входит в привычные инструменты, но надёжность, контроль и инфраструктурные ограничения пока сдерживают автономные действия.\n\n**С прошлого выпуска:** Вектор не изменился; новые сигналы уточняют риски надёжности, нагрузки на команды и поставок чипов, но не показывают массового перехода к агентам [1, 3, 22, 24, 28].\n\n### Горизонты\n- **Неделя:** В обсуждениях вероятнее будут новые примеры настройки ИИ-функций в привычных интерфейсах, чем свидетельства массового перехода на отдельные AI-устройства; виджеты и Skills показывают направление, но не доказывают спрос [13, 15]. **Уверенность: средняя.**\n- **Месяц:** Команды продолжат испытывать агентные процессы на узких задачах, но автономность будет ограничивать стоимость координации и проверки результатов [22, 24]. **Уверенность: средняя.**\n- **Год:** Риск перебоев с чипами повысит внимание к эффективности вычислений, если прогноз дефицита на 2027 год реализуется; масштаб последствий пока неясен [28]. **Уверенность: низкая.**\n- **3 года:** Базовый сценарий — автоматизация отдельных операций с проверкой человеком, поскольку цена ошибки и трудоёмкость оркестрации ограничивают автономность. Пересмотр — при подтверждённых данных о надёжной работе без постоянного надзора [3, 22, 24]. **Уверенность: низкая.**\n- **5 лет:** Базовый сценарий — задачи будут меняться быстрее, чем исчезать профессии; пересмотр — при данных о масштабной замене целых ролей. Это гипотеза из анализа, не подтверждённая базой W/T: она не подключена. **Уверенность: низкая.**\n\n**Россия:** Недостаточно данных, чтобы оценить масштаб внедрения, рынок труда или доступность вычислений; локальные публикации описывают отдельные практики и сложности команд [21, 22, 24].\n\n**Растёт в ценности:** проверка и обратимость действий ИИ. **Снижается:** ценность автономности без доказанной надёжности. **Освоить:** добавьте в прототип подтверждение перед необратимым действием и протестируйте отмену ошибочного результата.",
     "model": "gpt-6-luna",
