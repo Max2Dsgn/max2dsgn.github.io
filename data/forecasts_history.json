@@ -1,5 +1,278 @@
 [
   {
+    "date": "2027-01-02",
+    "forecast": "**Главный вектор:** Ценность ИИ-продукта всё больше будет зависеть от надёжности, защиты данных и доказуемой пользы, а не от эффектности демонстрации.\n\n**С прошлого выпуска:** Вектор не меняется; появились сообщения об утечках пользовательских данных и ошибке ассистента, но это отдельные случаи, не оценка распространённости проблем [6][7][21].\n\n### Горизонты\n- **Неделя:** После сообщений об утечках команды будут чаще проверять, какие данные передают сторонним сервисам; причина — риск раскрытия разговоров и записей [6][7]. **Уверенность: средняя.**\n- **Месяц:** В новых ИИ-функциях сохранится необходимость подтверждения перед важным действием: пример с ошибочным советом показывает цену неверной интерпретации контекста [21]. **Уверенность: средняя.**\n- **Год:** Для продуктов в отдельных штатах США потребуется учитывать новые ограничения и требования к ИИ; механизм — разные правила для разных юрисдикций [8]. **Уверенность: средняя.**\n- **3 года:** Физический ИИ, вероятно, будет внедряться неравномерно: финансирование и предупреждения о возможном замедлении не доказывают готовности к массовому применению [2][27]. **Уверенность: низкая.**\n- **5 лет:** Базовый сценарий — ИИ автоматизирует отдельные задачи, но не вытеснит привычные приложения разом; пересмотр нужен при устойчивых данных о надёжности и экономике интеграции. **Уверенность: низкая; база W/T не предоставлена.**\n\n**Россия:** Данных для оценки рынка недостаточно: есть единичный пример ошибки ассистента и синтетический тест локальных моделей на доступном оборудовании [21][22].\n\n**Растёт в ценности:** контроль данных и проверяемость результата. **Снижается:** ценность эффектных демо без подтверждённой пользы. **Освоить:** проведите тест прототипа с неоднозначным запросом и проверьте, просит ли система уточнение до рискованного действия.",
+    "model": "gpt-6-luna",
+    "version": "2.2",
+    "research_layers": {
+      "world_model": {
+        "status": "not_initialized"
+      },
+      "trends": {
+        "status": "not_initialized"
+      }
+    },
+    "sources": [
+      {
+        "source": "TechCrunch",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "date": "Fri, 01 Jan 2027 18:00:00 +0000",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "id": 1
+      },
+      {
+        "source": "TechCrunch",
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+        "date": "Fri, 01 Jan 2027 17:00:00 +0000",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "id": 2
+      },
+      {
+        "source": "TechCrunch",
+        "title": "The government squeezes in one more startup stake before 2027",
+        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+        "date": "Fri, 01 Jan 2027 00:27:13 +0000",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "id": 3
+      },
+      {
+        "source": "TechCrunch",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "date": "Thu, 31 Dec 2026 19:27:58 +0000",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "id": 4
+      },
+      {
+        "source": "TechCrunch",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "date": "Thu, 31 Dec 2026 18:30:00 +0000",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "id": 5
+      },
+      {
+        "source": "The Verge",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+        "date": "2027-01-01T16:08:31-05:00",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "id": 6
+      },
+      {
+        "source": "The Verge",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+        "date": "2027-01-01T11:56:47-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "id": 7
+      },
+      {
+        "source": "The Verge",
+        "title": "Meet the new tech laws of 2027",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+        "date": "2027-01-01T08:00:00-05:00",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "id": 8
+      },
+      {
+        "source": "The Verge",
+        "title": "What to expect at CES 2027",
+        "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+        "date": "2027-01-01T08:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "id": 9
+      },
+      {
+        "source": "The Verge",
+        "title": "2026: a year in art on The Verge",
+        "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
+        "date": "2026-12-31T08:00:00-05:00",
+        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+        "id": 10
+      },
+      {
+        "source": "Wired",
+        "title": "Exoskeletons Are Coming for Your Knees",
+        "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+        "date": "Sat, 02 Jan 2027 11:30:00 +0000",
+        "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+        "id": 11
+      },
+      {
+        "source": "Wired",
+        "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+        "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+        "date": "Sat, 02 Jan 2027 10:00:00 +0000",
+        "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+        "id": 12
+      },
+      {
+        "source": "Wired",
+        "title": "Newegg Promo Codes and Coupons for January 2027",
+        "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
+        "date": "Sat, 02 Jan 2027 06:00:00 +0000",
+        "url": "https://www.wired.com/story/newegg-promo-code/",
+        "id": 13
+      },
+      {
+        "source": "Wired",
+        "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+        "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+        "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+        "url": "https://www.wired.com/review/hyte-y50/",
+        "id": 14
+      },
+      {
+        "source": "Wired",
+        "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+        "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+        "date": "Fri, 01 Jan 2027 06:00:00 +0000",
+        "url": "https://www.wired.com/story/google-workspace-promo-code/",
+        "id": 15
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Until breathing feels good",
+        "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+        "date": "Fri, 01 Jan 2027 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+        "id": 16
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "How Copenhagen charts a path forward for clean shipping",
+        "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
+        "date": "Thu, 31 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "id": 17
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+        "date": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "id": 18
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Four predictions for cybersecurity in 2027",
+        "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+        "date": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "id": 19
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "This invisible light could make indoor air safer",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+        "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "id": 20
+      },
+      {
+        "source": "Habr",
+        "title": "«У нас утечка документов». Как ИИ-ассистент решил, что мне пишет директор",
+        "summary": "В конце декабря мне восемь раз звонили мошенники. Я решила проверить, отличит ли нейросеть мошенника от моего директора, если оба торопят меня с ответом. Начала с переписки. Для эксперимента в BotHub мне понадобились вымышленная утечка документов, папка «Сметы» и два письма от директора. В обоих было одно слово — «Да». В первом случае ассистент посоветовал мне не отвечать. Во втором — поторопиться. Читать далее",
+        "date": "Sat, 02 Jan 2027 12:36:06 GMT",
+        "url": "https://habr.com/ru/companies/bothub/articles/1127602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127602",
+        "id": 21
+      },
+      {
+        "source": "Habr",
+        "title": "Плотные модели против MoE на 48 ГБ без NVLink: проверяем, на что способно доступное железо в синтетике",
+        "summary": "Проблема: миф о «входном билете за миллионы» Для руководителя или ИТ-директора внедрение локальных LLM чаще всего выглядит как выбор между двумя крайностями: Читать далее",
+        "date": "Sat, 02 Jan 2027 12:32:22 GMT",
+        "url": "https://habr.com/ru/articles/1127600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127600",
+        "id": 22
+      },
+      {
+        "source": "Habr",
+        "title": "Искусственный интеллект: от Ады Лавлейс до личного напарника в коде",
+        "summary": "Ещё в 1843 году Ада Лавлейс предупреждала: вычислительная машина способна делать лишь то, что мы умеем ей приказать. Спустя почти два века это правило никуда не делось — изменились только масштабы алгоритмов. В статье разбираем, почему одни люди боятся нейросетей, а другие слепо перекладывают на них всю работу, почему ответ модели на 50% зависит от точности вашего вопроса и как автор с помощью ИИ освоил C# и WPF, но всё равно пишет код короче нейросети. Читать далее",
+        "date": "Sat, 02 Jan 2027 12:08:08 GMT",
+        "url": "https://habr.com/ru/articles/1127590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127590",
+        "id": 23
+      },
+      {
+        "source": "Habr",
+        "title": "Выпуск обновления открытого проекта для создания и хранения в электронной библиотеке книг разного формата Calibre 9.22",
+        "summary": "1 января 2027 года состоялся выпуск открытого мультиплатформенного проекта Calibre 9.22 . Это программное решение для чтения, создания и хранения в электронной библиотеке цифровых книг разного формата. Исходный код проекта написан на Python и C и опубликован на GitHub под лицензией GNU General Public License v3.0. Версия Calibre 7.0 вышла в ноябре 2023 года. Сборка Calibre 8.0 вышла в марте 2025 года. Выпуск Calibre 9.0 случился в конце января 2026 года. Проект находится в разработке более 12 лет. Читать далее",
+        "date": "Sat, 02 Jan 2027 10:54:19 GMT",
+        "url": "https://habr.com/ru/articles/1127438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127438",
+        "id": 24
+      },
+      {
+        "source": "Habr",
+        "title": "Живые нейроны вместо электродов: парализованные будут ходить, а слепые — видеть?",
+        "summary": "За последние несколько лет разработчики нейроинтерфейсов добились неплохих результатов. Люди с парализованными конечностями уже могут играть в компьютерные игры, пользоваться интернетом и общаться с окружающими благодаря небольшим электронным устройствам, вживленным в мозг. Правда, у таких систем есть ряд проблем, избавиться от которых одними лишь достижениями микроэлектроники вряд ли получится. Это механические повреждения, проблемы с электроникой, разъединение электродов с нейронами и тому подобное. Интересный способ решения этой проблемы предложили специалисты американской компании Science Corp, основанной одним из создателей Neuralink. Он",
+        "date": "Sat, 02 Jan 2027 10:00:57 GMT",
+        "url": "https://habr.com/ru/companies/ru_mts/articles/1126570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126570",
+        "id": 25
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+        "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+        "date": "Fri, 01 Jan 2027 16:21:15 +0000",
+        "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+        "id": 26
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+        "date": "Fri, 01 Jan 2027 12:00:59 +0000",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "id": 27
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+        "date": "Wed, 30 Dec 2026 21:07:58 +0000",
+        "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "id": 28
+      },
+      {
+        "source": "Ars Technica",
+        "title": "The Trump Administration doesn't have a science policy; it has four",
+        "summary": "The administration's approach to science is even more confused than it needs to be.",
+        "date": "Wed, 30 Dec 2026 20:12:33 +0000",
+        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+        "id": 29
+      },
+      {
+        "source": "Ars Technica",
+        "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+        "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+        "date": "Wed, 30 Dec 2026 13:00:27 +0000",
+        "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "id": 30
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "UX Quiz: 2026 Year in Review",
+        "summary": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+        "date": "Fri, 01 Jan 2027 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 31
+      },
+      {
+        "source": "Nielsen Norman Group",
+        "title": "Top 10 UX Videos of 2026",
+        "summary": "The videos published in 2026 that were most popular at launch",
+        "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+        "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+        "id": 32
+      }
+    ],
+    "analysis": "## Сводка на 2 января 2027 года\n\nRSS — не независимо проверенные факты: ниже указано, что именно **сообщают публикации**, а не подтверждено редакцией анализа. Исследовательская база W/T не подключена. Предыдущий прогноз в целом сохраняет направление: от хайпа к проверке полезности, с ограничителями в виде надёжности и регулирования. Новых оснований менять его нет; этот выпуск, однако, почти не даёт данных об энергетике и масштабировании вычислений.\n\n### Шесть слоёв\n\n- **Экономика:** новости описывают закрытия и задержки ИИ-проектов, интерес робототехники к SPAC и возможное участие государства в стартапе [2][3][5]. Это отдельные сигналы о финансировании, не мера доходности отрасли.\n- **Труд:** системных сведений о занятости или изменении спроса на навыки нет. Общая гипотеза остаётся прежней: автоматизация задач не доказывает исчезновения профессий.\n- **Интерфейсы:** статья о настройке пользовательской ленты указывает на интерес к контролю рекомендаций [1], но не доказывает массового перехода к такому выбору. Продуктовые инструкции и обзоры не считаю сигналами изменения интерфейсов.\n- **Инфраструктура:** материал о физическом ИИ сообщает о признаках возможного замедления [27]. Данных для вывода о преодолении ограничений энергии и вычислений в этой подборке нет.\n- **Регулирование:** публикация описывает новые законы отдельных штатов США об ИИ и соцсетях [8]. Это не свидетельство единого глобального режима.\n- **Россия:** подборка содержит отдельные публикации о локальных моделях и ошибках ИИ-ассистента [21][22], но не даёт репрезентативной картины рынка. Оценка российской траектории остаётся с низкой уверенностью.\n\n### Значимые сигналы\n\n1. **Проверка ИИ на практике остаётся узким местом.** RSS сообщает о закрытиях и задержках проектов [5] и приводит единичный пример ошибочного совета ассистента [21]. Механизм: ненадёжный результат повышает стоимость контроля и тормозит передачу системе важных действий. **Контрсигнал:** это подборка случаев, а не данные об общей частоте ошибок или успешных внедрениях. **Горизонт:** недели–год; на 3–5 лет общий вывод зависит от зрелости конкретных процессов. Уверенность низкая–средняя.\n\n2. **Доверие и защита данных — практический барьер для делегирования.** Издания сообщают об утечке записей у Plaud и передаче метаданных чатов Claude стороннему сервису [6][7]. Механизм: инциденты могут усиливать требования к хранению, доступу и согласию. **Контрсигнал:** два случая не показывают масштаб проблемы по рынку. **Горизонт:** месяцы–год. Уверенность средняя в значимости риска, низкая в его распространённости.\n\n3. **Регуляторные требования могут фрагментировать продуктовые решения.** По публикации, ряд законов штатов США вводит ограничения для детских лент и требования к ИИ [8]. Механизм: компаниям приходится адаптировать функции и раскрытия для разных юрисдикций. **Контрсигнал:** сводка СМИ не заменяет проверку текстов законов; влияние на исполнение неизвестно. **Горизонт:** год; для 3–5 лет исход зависит от правоприменения.\n\n4. **Коммерциализация робототехники зависит от капитала и внедрения, а не только демонстраций.** В ленте — интерес производителей роботов к SPAC и предупреждение о возможном замедлении физического ИИ [2][27]. **Контрсигнал:** материалы не содержат сопоставимых данных о заказах, окупаемости или темпах внедрения. **Горизонт:** год–3 года, низкая уверенность.\n\n5. **В России есть слабый сигнал интереса к доступному локальному ИИ.** Habr описывает тест моделей на 48 ГБ памяти [22]. Механизм возможного влияния — меньшая зависимость от крупных облачных ресурсов. **Контрсигнал:** синтетический тест и единичная публикация не подтверждают производственную пригодность или широкое внедрение. **Горизонт:** год; для 3–5 лет данных недостаточно.\n\n**Горизонт 3–5 лет:** по общим отраслевым тенденциям, вероятнее постепенная автоматизация отдельных задач и сосуществование ИИ с привычными приложениями, чем одномоментная смена интерфейсов или профессий. Скорость будут определять надёжность, экономика интеграции и инфраструктура. В этой подборке сигналов мало, чтобы существенно уточнить долгосрочный прогноз."
+  },
+  {
     "date": "2027-01-01",
     "forecast": "**Главный вектор:** ИИ-внедрение будет проходить от хайпа к проверке полезности, а масштабирование ограничат надёжность, регулирование и инфраструктура.\n\n**С прошлого выпуска:** Вектор сохраняется; добавились сигналы о разрыве между инвестиционными ожиданиями и результатами проектов, а также о новых правилах для ИИ в отдельных штатах США [3][5][6].\n\n### Горизонты\n- **Неделя:** CES покажет новые прототипы, но сам показ не подтвердит готовность продуктов к массовому использованию: выставочные демонстрации не равны доказанному внедрению [7]. **Уверенность: средняя.**\n- **Месяц:** Команды будут внимательнее проверять полезность ИИ-функций до масштабирования: закрытия и задержки проектов усиливают цену неудачного запуска [3][5]. Пересмотреть прогноз стоит при новых данных о стабильном использовании. **Уверенность: средняя.**\n- **Год:** Продукты, доступные в затронутых штатах США, будут адаптировать к новым требованиям прозрачности и ограничениям [6]. **Уверенность: средняя.**\n- **3 года:** Базовый сценарий — физический ИИ будет внедряться неравномерно, поскольку интеграция требует надёжности и перестройки процессов; ускорение подтверждённых внедрений заставит пересмотреть оценку [26]. **Уверенность: низкая.**\n- **5 лет:** Энергоснабжение останется одним из условий масштабирования вычислений; пересмотр — при устойчивом смягчении ограничений сетей и появлении коммерческих поставок новой генерации [9][4]. **Уверенность: низкая.** База W/T не подключена, поэтому долгосрочный вывод опирается только на предоставленные анализ и новости.\n\n**Россия:** Данных для оценки рынка недостаточно: отдельные сигналы показывают сбой крупного сервиса [22] и разрыв между заявлениями о цифровых двойниках и производственной практикой [24].\n\n**Растёт в ценности:** проверяемая польза ИИ. **Снижается:** ценность демонстраций без устойчивого результата. **Освоить:** добавьте в прототип подтверждение перед необратимым действием и проверьте отмену на пользовательском тесте.",
     "model": "gpt-6-luna",
